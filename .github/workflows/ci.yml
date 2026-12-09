@@ -10,10 +10,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --check hd-engine.js && node --check engine-v2.js && node --check studio-v2.js && node --check sw.js
+      - run: node --check k1-engine.js && node --check k1-studio.js && node --check hd-engine.js && node --check engine-v2.js && node --check studio-v2.js && node --check sw.js
       - run: node tests/engine.test.cjs
 
       - run: node tests/hd.test.cjs
       - run: npm install --no-save playwright@1.57.0
       - run: npx playwright install --with-deps chromium
       - run: node tests/browser.test.cjs
+
+      - run: node tests/k1.test.cjs
+        env:
+          LITHO_FULL_HD: '1'
+      - run: node tests/k1-browser.test.cjs
