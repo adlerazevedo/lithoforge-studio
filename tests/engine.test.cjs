@@ -1,0 +1,17 @@
+'use strict';
+const assert=require('node:assert/strict');
+const E=require('../engine-v2.js');
+const p={w:100,h:80,n:18,m:14};
+const ms=['rect','ellipse','heart','hex','oct'].map(shape=>E.panel({...p,shape},(u,v)=>.8+2*u*v,shape));
+ms.push(E.sphere(40,32,18,(u,v)=>.8+u*v),E.frame(100,80,5,4),E.socket(100,100,3,4,3,5,30),E.stand(100,4,30,4,3),...E.coupons(10,10,15,.6,3,.5),...E.colorLayers(p,(u,v)=>[u,v,.4],.8,.8,.1));
+for(const m of ms)assert.equal(E.audit(m).ok,true,m.name);
+assert.equal(ms.length,24);
+const f=E.fit([1,2,3].map(t=>[t,Math.exp(-.8*t)]));
+assert.ok(Math.abs(f.mu-.8)<1e-8);
+assert.throws(()=>E.fit([[1,.5],[1,.4]]));
+assert.deepEqual(E.cmyk(0,0,0),[0,0,0,1]);
+const st=E.stl([ms[0]]);assert.equal(st.length,84+50*ms[0].f.length);assert.equal(new DataView(st.buffer).getUint32(80,true),ms[0].f.length);
+assert.ok(E.obj([ms[0]]).includes('\nf '));
+const zip=E.threeMF(ms.slice(-5));const d=new DataView(zip.buffer);assert.equal(d.getUint32(0,true),0x04034b50);assert.equal(d.getUint32(zip.length-22,true),0x06054b50);assert.equal(d.getUint16(zip.length-12,true),3);
+assert.ok(Buffer.from(zip).includes(Buffer.from('3D/3dmodel.model')));assert.ok(Buffer.from(zip).includes(Buffer.from('basematerials')));
+console.log('OK: 24 meshes, optical regression, CMYK, STL, OBJ, 3MF ZIP');
