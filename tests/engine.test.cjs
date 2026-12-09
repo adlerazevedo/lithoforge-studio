@@ -15,3 +15,9 @@ assert.ok(E.obj([ms[0]]).includes('\nf '));
 const zip=E.threeMF(ms.slice(-5));const d=new DataView(zip.buffer);assert.equal(d.getUint32(0,true),0x04034b50);assert.equal(d.getUint32(zip.length-22,true),0x06054b50);assert.equal(d.getUint16(zip.length-12,true),3);
 assert.ok(Buffer.from(zip).includes(Buffer.from('3D/3dmodel.model')));assert.ok(Buffer.from(zip).includes(Buffer.from('basematerials')));
 console.log('OK: 24 meshes, optical regression, CMYK, STL, OBJ, 3MF ZIP');
+
+for(const m of ms.slice(0,9))assert.equal(E.intersectionAudit(m).ok,true,m.name);
+const crossing={v:[[0,0,0],[2,0,0],[0,2,0],[.5,.5,-1],[.5,.5,1],[1,.5,0]],f:[[0,1,2],[3,4,5]]};assert.equal(E.intersectionAudit(crossing).hits.length,1);
+const coplanar={v:[[0,0,0],[2,0,0],[0,2,0],[.2,.2,0],[.3,.2,0],[.2,.3,0]],f:[[0,1,2],[3,4,5]]};assert.equal(E.intersectionAudit(coplanar).hits.length,1);
+assert.ok(Buffer.from(zip).includes(Buffer.from('<components>')));
+console.log('OK: BVH/SAT and grouped 3MF');
