@@ -1,4 +1,8 @@
-# LithoForge Studio 1.0
+# LithoForge Studio
+
+**Novo:** [Laboratórios 2.0 experimentais](README-v2.md) · [Abrir interface avançada](studio.html). A versão clássica 1.0 permanece disponível em `index.html`.
+
+## Estúdio clássico 1.0
 
 **Image · Light · Form** — aplicação estática para criar litofanias em milímetros. HTML, CSS e JavaScript nativos; sem dependências remotas, backend, cadastro, telemetria ou envio de fotografias. O nome e a identidade visual são escolhas de projeto, sem pesquisa de disponibilidade de marca.
 
