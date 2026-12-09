@@ -9,8 +9,8 @@ Acesso: [Estúdio clássico](index.html) · [Laboratórios](studio.html). Aplica
 - Lamp Builder: quatro painéis, base e tampa quadradas com canal parametrizado, abertura central para LED, folgas, profundidade e espessuras. As fotos são usadas em sequência e repetidas se houver menos de quatro. Prévia de montagem e layout separado; o kit não inclui fonte, cabeamento ou fixações elétricas. Confira encaixes e cantos; LED de baixa emissão de calor.
 - Accessory Lab: suporte com canal, moldura aberta, base/tampa com canal e olhal fechado. Não inclui ganchos abertos, encaixes de lâmpada normalizados ou roscas.
 - Optical Lab: cupons com espessura linearmente espaçada, regressão de ln(I/I0) e exportação/importação de perfil JSON. Transmissão medida em porcentagem. A regressão não é uma certificação do material.
-- Exportação: STL binário, OBJ, 3MF básico com materiais, ZIP de STL individuais, PNG de prévia e projeto JSON. Nenhum G-code.
-- Auditoria: arestas abertas, arestas não manifold, orientação, triângulos degenerados, coordenadas inválidas e volume positivo. Bloqueia exportação se uma peça falhar. Não detecta interseções arbitrárias nem avalia colisão entre peças; não substitui fatiador.
+- Exportação: STL binário, OBJ, 3MF básico com materiais e agrupamento de componentes CMYK, ZIP de STL individuais, PNG de prévia e projeto JSON. Nenhum G-code.
+- Auditoria: arestas abertas, arestas não manifold, orientação, triângulos degenerados, coordenadas inválidas e volume positivo. Bloqueia exportação se uma peça falhar. Teste adicional sob demanda: BVH e eixos separadores para pares de triângulos não adjacentes, limitado a 300 mil pares por peça; pode ser inconclusivo e não testa interseções entre faces com vértices compartilhados nem colisão entre peças. Bloqueia exportação ao detectar colisão. Não substitui fatiador.
 - Limite de resolução: até 150 divisões por eixo (90 em CMYK), formas radiais usam discretização polar. A resolução alvo pode ser reduzida. O preview simplifica faces; o arquivo exportado mantém a malha gerada.
 
 ## Testes
