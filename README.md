@@ -1,5 +1,7 @@
 # LithoForge Studio
 
+**2.2:** [K1 Studio](k1.html) — [documentação Creality K1](README-k1.md), passos independentes a partir de 0,04 mm, malha adaptativa, STL em disco e 3MF compactado.
+
 **Novo:** [Laboratórios 2.0 experimentais](README-v2.md) · [Abrir interface avançada](studio.html). A versão clássica 1.0 permanece disponível em `index.html`.
 
 ## Motor HD 2.1 — 9 dez 2026
