@@ -1,3 +1,13 @@
+# LithoForge Studio 2.4 — international edition
+
+[Open application](https://adlerazevedo.github.io/lithoforge-studio/) · [English manual](manual-en.html?lang=en) · [Manual em português](manual.html?lang=pt) · [Support / Apoio](support.html)
+
+Português (Brasil) e inglês: seleção inicial pelo idioma do navegador (inglês para os demais idiomas), preferência local e seletor manual. Salve o projeto antes de trocar o idioma, pois a troca recarrega a página. O catálogo inglês cobre controles, navegação, pop-up e mensagens usuais; diagnósticos internos e trechos de relatórios ainda podem aparecer em português. Os manuais têm 12 capítulos cada. Traduções adicionais são futuras.
+
+Doações: Pix brasileiro permanece ativo. PayPal, Stripe (cartões), GitHub Sponsors e Ko-fi têm integração por links HTTPS oficiais em `pix-config.js`; ficam desativados enquanto não houver URLs de recebimento fornecidas pelo titular. A página oferece contato para alternativas internacionais. Não há processamento de cartões, cobrança automática, conversão de moeda, criação de conta nem confirmação de recebimento na aplicação. Tarifas e moedas dependem do provedor e do país.
+
+## Documentation / Documentação anterior
+
 # LithoForge Studio 2.3 — interface unificada
 
 **[Abrir aplicação](https://adlerazevedo.github.io/lithoforge-studio/)** · processamento local, sem upload de fotografias. O único ponto de entrada é `index.html`. As rotas antigas `studio.html` e `k1.html` redirecionam para ele. Os motores anteriores permanecem como módulos internos. Os documentos README-v2.md e README-k1.md descrevem versões históricas e não são instruções da interface atual.
