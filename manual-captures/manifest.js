@@ -1,6 +1,6 @@
 'use strict';
 globalThis.LITHO_MANUAL_CAPTURE={
-  "commit": "7d0d2f90caad6773919d3ac07ecadcdb0ea2d10c",
+  "commit": "99b3c0a299390dec8119eafdd7d5276acfff0cb6",
   "layoutRevision": "inline-2",
   "files": [
     "manual-captures/pt/welcome.png",
