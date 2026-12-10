@@ -344,7 +344,8 @@ const LITHO_LOCALES={
     "Para parcerias, projetos, pesquisa, desenvolvimento e sugestões de colaboração, entre em contato com Adler Lima Botelho de Azevedo, desenvolvedor do LithoForge Studio.": "如有合作、项目、研究或开发提案，请联系 LithoForge Studio 开发者 Adler Lima Botelho de Azevedo。",
     "Se você não utiliza Pix, solicite uma alternativa internacional pelo contato abaixo. Não há cobrança pelo uso do software.": "如果无法使用 Pix，请通过下方联系方式咨询国际支付。软件免费。",
     "LithoForge Studio 2.3 · aplicação unificada": "LithoForge Studio 2.5 · 统一应用",
-    "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.5 · 统一应用"
+    "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.5 · 统一应用",
+    "LithoForge Studio 2.5 · aplicação unificada": "LithoForge Studio 2.5 · 统一应用"
   },
   "ja": {
     "Tipo de projeto": "プロジェクトの種類",
@@ -690,7 +691,8 @@ const LITHO_LOCALES={
     "Para parcerias, projetos, pesquisa, desenvolvimento e sugestões de colaboração, entre em contato com Adler Lima Botelho de Azevedo, desenvolvedor do LithoForge Studio.": "提携、プロジェクト、研究、開発のご提案は開発者 Adler Lima Botelho de Azevedo まで。",
     "Se você não utiliza Pix, solicite uma alternativa internacional pelo contato abaixo. Não há cobrança pelo uso do software.": "Pixを利用できない場合は下記連絡先へ。ソフトの利用は無料です。",
     "LithoForge Studio 2.3 · aplicação unificada": "LithoForge Studio 2.5 · 統合アプリ",
-    "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.5 · 統合アプリ"
+    "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.5 · 統合アプリ",
+    "LithoForge Studio 2.5 · aplicação unificada": "LithoForge Studio 2.5 · 統合アプリ"
   },
   "hi": {
     "Tipo de projeto": "प्रोजेक्ट प्रकार",
@@ -1036,7 +1038,8 @@ const LITHO_LOCALES={
     "Para parcerias, projetos, pesquisa, desenvolvimento e sugestões de colaboração, entre em contato com Adler Lima Botelho de Azevedo, desenvolvedor do LithoForge Studio.": "साझेदारी, परियोजना, शोध और विकास के लिए डेवलपर Adler Lima Botelho de Azevedo से संपर्क करें।",
     "Se você não utiliza Pix, solicite uma alternativa internacional pelo contato abaixo. Não há cobrança pelo uso do software.": "Pix उपयोग न कर सकें तो नीचे संपर्क से अंतरराष्ट्रीय विकल्प पूछें। सॉफ़्टवेयर मुफ़्त है।",
     "LithoForge Studio 2.3 · aplicação unificada": "LithoForge Studio 2.5 · एकीकृत ऐप",
-    "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.5 · एकीकृत ऐप"
+    "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.5 · एकीकृत ऐप",
+    "LithoForge Studio 2.5 · aplicação unificada": "LithoForge Studio 2.5 · एकीकृत ऐप"
   },
   "de": {
     "Tipo de projeto": "Projekttyp",
@@ -1382,7 +1385,8 @@ const LITHO_LOCALES={
     "Para parcerias, projetos, pesquisa, desenvolvimento e sugestões de colaboração, entre em contato com Adler Lima Botelho de Azevedo, desenvolvedor do LithoForge Studio.": "Für Partnerschaften, Projekte, Forschung und Entwicklung kontaktieren Sie Entwickler Adler Lima Botelho de Azevedo.",
     "Se você não utiliza Pix, solicite uma alternativa internacional pelo contato abaixo. Não há cobrança pelo uso do software.": "Wenn Pix nicht möglich ist, fragen Sie unten nach einer internationalen Option. Die Software ist kostenlos.",
     "LithoForge Studio 2.3 · aplicação unificada": "LithoForge Studio 2.5 · integrierte Anwendung",
-    "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.5 · integrierte Anwendung"
+    "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.5 · integrierte Anwendung",
+    "LithoForge Studio 2.5 · aplicação unificada": "LithoForge Studio 2.5 · integrierte Anwendung"
   },
   "ru": {
     "Tipo de projeto": "Тип проекта",
@@ -1728,7 +1732,8 @@ const LITHO_LOCALES={
     "Para parcerias, projetos, pesquisa, desenvolvimento e sugestões de colaboração, entre em contato com Adler Lima Botelho de Azevedo, desenvolvedor do LithoForge Studio.": "Для партнёрств, проектов, исследований и разработки обращайтесь к разработчику Adler Lima Botelho de Azevedo.",
     "Se você não utiliza Pix, solicite uma alternativa internacional pelo contato abaixo. Não há cobrança pelo uso do software.": "Если Pix недоступен, запросите международный способ через контакт ниже. ПО бесплатно.",
     "LithoForge Studio 2.3 · aplicação unificada": "LithoForge Studio 2.5 · единое приложение",
-    "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.5 · единое приложение"
+    "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.5 · единое приложение",
+    "LithoForge Studio 2.5 · aplicação unificada": "LithoForge Studio 2.5 · единое приложение"
   },
   "fr": {
     "Tipo de projeto": "Type de projet",
@@ -2074,7 +2079,8 @@ const LITHO_LOCALES={
     "Para parcerias, projetos, pesquisa, desenvolvimento e sugestões de colaboração, entre em contato com Adler Lima Botelho de Azevedo, desenvolvedor do LithoForge Studio.": "Pour partenariats, projets, recherche et développement, contactez Adler Lima Botelho de Azevedo, développeur.",
     "Se você não utiliza Pix, solicite uma alternativa internacional pelo contato abaixo. Não há cobrança pelo uso do software.": "Si Pix n’est pas utilisable, demandez une option internationale au contact ci-dessous. Le logiciel est gratuit.",
     "LithoForge Studio 2.3 · aplicação unificada": "LithoForge Studio 2.5 · application unifiée",
-    "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.5 · application unifiée"
+    "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.5 · application unifiée",
+    "LithoForge Studio 2.5 · aplicação unificada": "LithoForge Studio 2.5 · application unifiée"
   },
   "es": {
     "Tipo de projeto": "Tipo de proyecto",
@@ -2420,6 +2426,7 @@ const LITHO_LOCALES={
     "Para parcerias, projetos, pesquisa, desenvolvimento e sugestões de colaboração, entre em contato com Adler Lima Botelho de Azevedo, desenvolvedor do LithoForge Studio.": "Para alianzas, proyectos, investigación y desarrollo, contacte con el desarrollador Adler Lima Botelho de Azevedo.",
     "Se você não utiliza Pix, solicite uma alternativa internacional pelo contato abaixo. Não há cobrança pelo uso do software.": "Si no usa Pix, solicite una alternativa internacional mediante el contacto siguiente. El software es gratuito.",
     "LithoForge Studio 2.3 · aplicação unificada": "LithoForge Studio 2.5 · aplicación unificada",
-    "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.5 · aplicación unificada"
+    "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.5 · aplicación unificada",
+    "LithoForge Studio 2.5 · aplicação unificada": "LithoForge Studio 2.5 · aplicación unificada"
   }
 };
