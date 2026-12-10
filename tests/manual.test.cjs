@@ -1,0 +1,5 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),read=p=>fs.readFileSync(path.join(__dirname,'..',p),'utf8'),m=JSON.parse(read('manual-figures.json')),sprite=read('manual-figures.svg'),ids=[...sprite.matchAll(/<symbol id="([^"]+)"/g)].map(x=>x[1]);
+assert.equal(m.length,64);assert.equal(m.filter(f=>f.source==='computed').length,32);assert.equal(new Set(ids).size,64);assert.ok(m.every(f=>ids.includes(f.id)&&f.pt&&f.en));
+for(let p of ['manual.html','manual-en.html']){let c=read(p),h=[...c.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);assert.equal(new Set(h).size,h.length);assert.equal((c.match(/<section id="/g)||[]).length,12);assert.equal((c.match(/<figure class="tech-figure" id=/g)||[]).length,64);assert.equal((c.match(/data-capture hidden/g)||[]).length,8);for(let x of c.matchAll(/<use href="manual-figures\.svg#([^"]+)"/g))assert.ok(ids.includes(x[1]));for(let x of c.matchAll(/href="#([^"]+)"/g))assert.ok(h.includes(x[1]));}
+console.log('OK: 64 original figures, two languages, 12 chapters, cross references and capture slots');
