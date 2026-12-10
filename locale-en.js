@@ -343,5 +343,6 @@ const LITHO_EN={
   "Idioma / Language": "Language / Idioma",
   "Manual completo de instruções": "Complete user manual",
   "Idioma do navegador": "Browser language",
-  "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.4 · unified application"
+  "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.4 · unified application",
+  "LithoForge Studio 2.5 · aplicação unificada": "LithoForge Studio 2.5 · unified application"
 };
