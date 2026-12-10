@@ -1,0 +1,450 @@
+[
+  {
+    "ch": "inicio",
+    "id": "physics",
+    "pt": "Princípio de transmissão: regiões finas transmitem mais luz que regiões espessas.",
+    "en": "Transmission principle: thin regions transmit more light than thick regions.",
+    "source": "schematic"
+  },
+  {
+    "ch": "inicio",
+    "id": "pipeline",
+    "pt": "Fluxo: fotografia → mapa tonal → espessura → malha → impressão.",
+    "en": "Workflow: photograph → tone map → thickness → mesh → print.",
+    "source": "schematic"
+  },
+  {
+    "ch": "inicio",
+    "id": "optical-law",
+    "pt": "Curva teórica T = exp(−μt), μ = 0,85 mm⁻¹; não é uma medição.",
+    "en": "Theoretical T = exp(−μt), μ = 0.85 mm⁻¹; not measured.",
+    "source": "schematic"
+  },
+  {
+    "ch": "inicio",
+    "id": "starter",
+    "pt": "Configuração inicial ilustrativa: 100 × 100 mm, moldura 3 mm, t = 0,8–3,2 mm.",
+    "en": "Illustrative starting settings: 100 × 100 mm, 3 mm frame, t = 0.8–3.2 mm.",
+    "source": "schematic"
+  },
+  {
+    "ch": "interface",
+    "id": "layout",
+    "pt": "Esquema da interface (não é captura): 1 configurações; 2 visualizador; 3 fabricação.",
+    "en": "Workspace diagram (not a screenshot): 1 settings; 2 viewer; 3 fabrication.",
+    "source": "schematic"
+  },
+  {
+    "ch": "interface",
+    "id": "privacy",
+    "pt": "Fotos e JSON ficam no dispositivo; o servidor entrega apenas a aplicação.",
+    "en": "Photos and JSON remain on your device; the server delivers the application.",
+    "source": "schematic"
+  },
+  {
+    "ch": "interface",
+    "id": "project-flow",
+    "pt": "Salvar e reabrir JSON preserva parâmetros e imagens incorporadas; trocar idioma recarrega a aplicação.",
+    "en": "Save/reopen JSON preserves embedded images and parameters; changing language reloads the application.",
+    "source": "schematic"
+  },
+  {
+    "ch": "imagem",
+    "id": "fit-fill",
+    "pt": "Preencher: o quadro de destino corta o excedente da fotografia.",
+    "en": "Fill: the destination frame crops the excess image.",
+    "source": "schematic"
+  },
+  {
+    "ch": "imagem",
+    "id": "fit-contain",
+    "pt": "Conter: a fotografia inteira é preservada, com faixas quando as proporções divergem.",
+    "en": "Contain: the full photo is retained, with bands when aspect ratios differ.",
+    "source": "schematic"
+  },
+  {
+    "ch": "imagem",
+    "id": "rotate",
+    "pt": "Rotação de 90° e espelhamento horizontal: confira a orientação antes de exportar.",
+    "en": "90° rotation and horizontal mirroring: verify orientation before exporting.",
+    "source": "schematic"
+  },
+  {
+    "ch": "imagem",
+    "id": "zoom-pan",
+    "pt": "Zoom e deslocamento: o enquadramento muda sem alterar o arquivo original.",
+    "en": "Zoom and offset: framing changes without modifying the original file.",
+    "source": "schematic"
+  },
+  {
+    "ch": "imagem",
+    "id": "channels",
+    "pt": "Separação RGB e luminância: cada canal pode gerar contraste diferente.",
+    "en": "RGB separation and luminance: each channel may produce different contrast.",
+    "source": "schematic"
+  },
+  {
+    "ch": "imagem",
+    "id": "gamma",
+    "pt": "Curvas de gama: 0,5; 1; 2. Ilustração da transformação tonal x^(1/γ).",
+    "en": "Gamma curves: 0.5, 1, 2. Illustration of x^(1/γ) tone transform.",
+    "source": "schematic"
+  },
+  {
+    "ch": "filtros",
+    "id": "filter-raw",
+    "pt": "Raster sintético original, com ruído e dois picos isolados.",
+    "en": "Original synthetic raster with noise and two isolated spikes.",
+    "source": "computed"
+  },
+  {
+    "ch": "filtros",
+    "id": "filter-median",
+    "pt": "Mediana 3 × 3, intensidade 1: resultado calculado pelo motor.",
+    "en": "Median 3 × 3, strength 1: computed by the engine.",
+    "source": "computed"
+  },
+  {
+    "ch": "filtros",
+    "id": "filter-gaussian",
+    "pt": "Gaussiano σ = 0,8 amostra nos dois eixos: resultado do motor.",
+    "en": "Gaussian σ = 0.8 samples on both axes: engine output.",
+    "source": "computed"
+  },
+  {
+    "ch": "filtros",
+    "id": "filter-bilateral",
+    "pt": "Bilateral, intensidade 1 e σ de faixa 0,12: resultado do motor.",
+    "en": "Bilateral, strength 1 and range σ 0.12: engine output.",
+    "source": "computed"
+  },
+  {
+    "ch": "filtros",
+    "id": "filter-despike",
+    "pt": "Anti-picos (limiar 0,35 mm): 2 pontos corrigidos neste raster sintético.",
+    "en": "Anti-spike (0.35 mm threshold): 2 points corrected in this synthetic raster.",
+    "source": "computed"
+  },
+  {
+    "ch": "filtros",
+    "id": "filter-gradient",
+    "pt": "Gradiente axial limitado a 2 mm/mm: máximo amostrado 18.63 → 2.00 mm/mm.",
+    "en": "Axial gradient limited to 2 mm/mm: sampled maximum 18.63 → 2.00 mm/mm.",
+    "source": "computed"
+  },
+  {
+    "ch": "filtros",
+    "id": "filter-portrait",
+    "pt": "Comparação do raster original com o preset Retrato, usando os parâmetros do motor atual.",
+    "en": "Original raster versus Portrait preset, using current engine settings.",
+    "source": "computed"
+  },
+  {
+    "ch": "filtros",
+    "id": "filter-section",
+    "pt": "Corte da espessura na linha 10: laranja original, verde após anti-picos e limite de gradiente.",
+    "en": "Thickness cross-section at row 10: orange original, teal after anti-spike and gradient limit.",
+    "source": "computed"
+  },
+  {
+    "ch": "filtros",
+    "id": "filter-thickness",
+    "pt": "Mapa de espessura calculado após o preset Retrato: azul fino, vermelho espesso.",
+    "en": "Computed thickness map after Portrait preset: blue thin, red thick.",
+    "source": "computed"
+  },
+  {
+    "ch": "modelo",
+    "id": "shape-rect",
+    "pt": "Retângulo: renderização vetorial da malha de exemplo gerada pelo motor.",
+    "en": "Rectangle: vector rendering of a sample mesh generated by the engine.",
+    "source": "computed"
+  },
+  {
+    "ch": "modelo",
+    "id": "shape-ellipse",
+    "pt": "Círculo / elipse: renderização vetorial da malha de exemplo gerada pelo motor.",
+    "en": "Circle / ellipse: vector rendering of a sample mesh generated by the engine.",
+    "source": "computed"
+  },
+  {
+    "ch": "modelo",
+    "id": "shape-heart",
+    "pt": "Coração estilizado: renderização vetorial da malha de exemplo gerada pelo motor.",
+    "en": "Stylized heart: vector rendering of a sample mesh generated by the engine.",
+    "source": "computed"
+  },
+  {
+    "ch": "modelo",
+    "id": "shape-hex",
+    "pt": "Hexágono: renderização vetorial da malha de exemplo gerada pelo motor.",
+    "en": "Hexagon: vector rendering of a sample mesh generated by the engine.",
+    "source": "computed"
+  },
+  {
+    "ch": "modelo",
+    "id": "shape-oct",
+    "pt": "Octógono: renderização vetorial da malha de exemplo gerada pelo motor.",
+    "en": "Octagon: vector rendering of a sample mesh generated by the engine.",
+    "source": "computed"
+  },
+  {
+    "ch": "modelo",
+    "id": "shape-sphere",
+    "pt": "Esfera fechada: malha de duas superfícies, sem abertura para LED.",
+    "en": "Closed sphere: two-surface mesh with no LED opening.",
+    "source": "computed"
+  },
+  {
+    "ch": "modelo",
+    "id": "shape-arc",
+    "pt": "Arco: exemplo do motor curvo; dimensões dependem do desenvolvimento e dos parâmetros.",
+    "en": "Arc: curved-engine example; dimensions depend on developed surface and settings.",
+    "source": "computed"
+  },
+  {
+    "ch": "modelo",
+    "id": "shape-cylinder",
+    "pt": "Cilindro: exemplo do motor curvo; dimensões dependem do desenvolvimento e dos parâmetros.",
+    "en": "Cylinder: curved-engine example; dimensions depend on developed surface and settings.",
+    "source": "computed"
+  },
+  {
+    "ch": "modelo",
+    "id": "shape-sphereBand",
+    "pt": "Faixa esférica: exemplo do motor curvo; dimensões dependem do desenvolvimento e dos parâmetros.",
+    "en": "Spherical band: curved-engine example; dimensions depend on developed surface and settings.",
+    "source": "computed"
+  },
+  {
+    "ch": "modelo",
+    "id": "shape-vase",
+    "pt": "Vaso: exemplo do motor curvo; dimensões dependem do desenvolvimento e dos parâmetros.",
+    "en": "Vase: curved-engine example; dimensions depend on developed surface and settings.",
+    "source": "computed"
+  },
+  {
+    "ch": "modelo",
+    "id": "shape-bell",
+    "pt": "Sino: exemplo do motor curvo; dimensões dependem do desenvolvimento e dos parâmetros.",
+    "en": "Bell: curved-engine example; dimensions depend on developed surface and settings.",
+    "source": "computed"
+  },
+  {
+    "ch": "modelo",
+    "id": "shape-pumpkin",
+    "pt": "Abóbora: exemplo do motor curvo; dimensões dependem do desenvolvimento e dos parâmetros.",
+    "en": "Pumpkin: curved-engine example; dimensions depend on developed surface and settings.",
+    "source": "computed"
+  },
+  {
+    "ch": "modelo",
+    "id": "frame-cut",
+    "pt": "Corte da moldura: largura b, espessura f e intervalo tmin–tmax da imagem.",
+    "en": "Frame cross-section: width b, thickness f and image range tmin–tmax.",
+    "source": "schematic"
+  },
+  {
+    "ch": "modelo",
+    "id": "uniform-grid",
+    "pt": "Grade uniforme: passos X e Y independentes, sem redução silenciosa.",
+    "en": "Uniform grid: independent X and Y steps without silent reduction.",
+    "source": "schematic"
+  },
+  {
+    "ch": "modelo",
+    "id": "adaptive-grid",
+    "pt": "Malha adaptativa calculada: 272 faces totais contra 1440 uniformes no exemplo de 12 × 12 mm.",
+    "en": "Computed adaptive mesh: 272 total faces versus 1440 uniform in this 12 × 12 mm example.",
+    "source": "computed"
+  },
+  {
+    "ch": "modelo",
+    "id": "sampling",
+    "pt": "Amostragem anisotrópica: passo horizontal e vertical podem ser diferentes.",
+    "en": "Anisotropic sampling: horizontal and vertical steps can differ.",
+    "source": "schematic"
+  },
+  {
+    "ch": "projetos",
+    "id": "cmyk-explode",
+    "pt": "CMYK experimental: vista explodida de cinco volumes calculados (separação visual, não posição de impressão).",
+    "en": "Experimental CMYK: exploded view of five computed volumes (visual separation, not print position).",
+    "source": "computed"
+  },
+  {
+    "ch": "projetos",
+    "id": "lamp-assembled",
+    "pt": "Luminária: quatro painéis, base e tampa; montagem demonstrativa a partir das malhas.",
+    "en": "Lamp: four panels, base and lid; illustrative assembly of generated meshes.",
+    "source": "computed"
+  },
+  {
+    "ch": "projetos",
+    "id": "lamp-explode",
+    "pt": "Vista explodida: painéis laterais e tampa deslocados apenas para explicar a montagem.",
+    "en": "Exploded view: side panels and lid displaced only to explain assembly.",
+    "source": "computed"
+  },
+  {
+    "ch": "projetos",
+    "id": "acc-stand",
+    "pt": "Suporte de mesa: exemplo de peça gerada pelo motor; valide o encaixe.",
+    "en": "Table stand: engine-generated example; validate fit.",
+    "source": "computed"
+  },
+  {
+    "ch": "projetos",
+    "id": "acc-frame",
+    "pt": "Moldura aberta: exemplo de peça gerada pelo motor; valide o encaixe.",
+    "en": "Open frame: engine-generated example; validate fit.",
+    "source": "computed"
+  },
+  {
+    "ch": "projetos",
+    "id": "acc-socket",
+    "pt": "Base com canal e abertura: exemplo de peça gerada pelo motor; valide o encaixe.",
+    "en": "Channel base with opening: engine-generated example; validate fit.",
+    "source": "computed"
+  },
+  {
+    "ch": "projetos",
+    "id": "acc-hook",
+    "pt": "Olhal fechado: exemplo de peça gerada pelo motor; valide o encaixe.",
+    "en": "Closed eyelet: engine-generated example; validate fit.",
+    "source": "computed"
+  },
+  {
+    "ch": "optica",
+    "id": "coupons",
+    "pt": "Cupons ópticos: exemplo de dez espessuras crescentes de 0,6 a 3,2 mm.",
+    "en": "Optical coupons: ten sample thicknesses increasing from 0.6 to 3.2 mm.",
+    "source": "computed"
+  },
+  {
+    "ch": "optica",
+    "id": "measurement",
+    "pt": "Ensaio esquemático: mesma fonte, distância e sensor; medir I₀ e I com o cupom.",
+    "en": "Measurement schematic: same source, distance and sensor; measure I₀ and I with coupon.",
+    "source": "schematic"
+  },
+  {
+    "ch": "optica",
+    "id": "fit-log",
+    "pt": "Linearização de Beer–Lambert: ln(T) = −μt, exemplo ideal com μ = 0,85 mm⁻¹.",
+    "en": "Beer–Lambert linearization: ln(T) = −μt, ideal example with μ = 0.85 mm⁻¹.",
+    "source": "schematic"
+  },
+  {
+    "ch": "impressao",
+    "id": "orientation",
+    "pt": "Orientação plana versus vertical: Z representa a espessura ou a altura da foto, respectivamente.",
+    "en": "Flat versus upright orientation: Z represents thickness or photo height, respectively.",
+    "source": "schematic"
+  },
+  {
+    "ch": "impressao",
+    "id": "layer",
+    "pt": "Altura de camada: 0,12; 0,08; 0,04 mm (representação ampliada; não à escala do bico).",
+    "en": "Layer heights: 0.12, 0.08, 0.04 mm (magnified illustration; not nozzle scale).",
+    "source": "schematic"
+  },
+  {
+    "ch": "impressao",
+    "id": "brim",
+    "pt": "Verificação da mesa: dimensões da peça mais brim nos dois lados de X e Y.",
+    "en": "Build plate check: part dimensions plus brim on both sides of X and Y.",
+    "source": "schematic"
+  },
+  {
+    "ch": "impressao",
+    "id": "nozzle",
+    "pt": "Diâmetro do bico e altura de camada são parâmetros distintos do passo da malha.",
+    "en": "Nozzle diameter and layer height are distinct from mesh sampling step.",
+    "source": "schematic"
+  },
+  {
+    "ch": "visual",
+    "id": "view-modes",
+    "pt": "Modos do visualizador: 3D, luz, original, cor tratada, comparação, mapas e montagem quando disponível.",
+    "en": "Viewer modes: 3D, light, original, adjusted color, comparison, maps and assembly when available.",
+    "source": "computed"
+  },
+  {
+    "ch": "visual",
+    "id": "closed-open",
+    "pt": "Auditoria de arestas: duas faces por aresta interna em malha fechada; contorno aberto tem uma face.",
+    "en": "Edge audit: two faces per interior edge in a closed mesh; an open boundary has one face.",
+    "source": "schematic"
+  },
+  {
+    "ch": "visual",
+    "id": "degenerate",
+    "pt": "Triângulo degenerado: três pontos colineares produzem área nula.",
+    "en": "Degenerate triangle: three collinear points produce zero area.",
+    "source": "schematic"
+  },
+  {
+    "ch": "visual",
+    "id": "intersection",
+    "pt": "Interseção esquemática de dois triângulos não adjacentes; auditoria limitada não certifica todos os casos.",
+    "en": "Schematic intersection of two nonadjacent triangles; bounded audit does not certify all cases.",
+    "source": "schematic"
+  },
+  {
+    "ch": "exportacao",
+    "id": "formats",
+    "pt": "Formatos: STL geometria, 3MF pacote, OBJ malha, ZIP peças, PNG imagem, JSON projeto.",
+    "en": "Formats: STL geometry, 3MF package, OBJ mesh, ZIP parts, PNG image, JSON project.",
+    "source": "schematic"
+  },
+  {
+    "ch": "exportacao",
+    "id": "size-graph",
+    "pt": "Tamanho STL calculado para 100 × 100 mm, malha uniforme isotrópica. Escala em MB.",
+    "en": "Calculated STL size for a 100 × 100 mm uniform isotropic mesh. Scale in MB.",
+    "source": "computed"
+  },
+  {
+    "ch": "exportacao",
+    "id": "stream",
+    "pt": "Gravação direta: Worker envia blocos e aguarda confirmação da escrita, sem acumular o STL inteiro.",
+    "en": "Direct-to-disk: Worker sends chunks and waits for write acknowledgment, without accumulating the entire STL.",
+    "source": "schematic"
+  },
+  {
+    "ch": "problemas",
+    "id": "spike-diagnosis",
+    "pt": "Picos isolados versus contorno contínuo: trate ruído sem apagar toda a estrutura.",
+    "en": "Isolated spikes versus continuous edge: treat noise without erasing the entire structure.",
+    "source": "schematic"
+  },
+  {
+    "ch": "problemas",
+    "id": "fit-diagnosis",
+    "pt": "Folga por lado c: canal = espessura da peça + 2c; confirme em corpo de prova.",
+    "en": "Clearance per side c: channel = part thickness + 2c; verify with test print.",
+    "source": "schematic"
+  },
+  {
+    "ch": "problemas",
+    "id": "workflow-diagnosis",
+    "pt": "Diagnóstico: imagem → parâmetros → malha → fatiador → impressão de teste.",
+    "en": "Diagnosis: image → settings → mesh → slicer → test print.",
+    "source": "schematic"
+  },
+  {
+    "ch": "estado",
+    "id": "validation",
+    "pt": "Validação em etapas: testes de código, navegador, fatiador e impressão física são verificações distintas.",
+    "en": "Validation stages: code, browser, slicer and physical print are separate checks.",
+    "source": "schematic"
+  },
+  {
+    "ch": "estado",
+    "id": "support-flow",
+    "pt": "Apoio voluntário: Pix e provedores internacionais configurados separadamente; o uso permanece gratuito.",
+    "en": "Voluntary support: Pix and international providers are configured separately; use remains free.",
+    "source": "schematic"
+  }
+]
