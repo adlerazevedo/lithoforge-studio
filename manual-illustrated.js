@@ -1,0 +1,1 @@
+'use strict';(()=>{for(let f of document.querySelectorAll('[data-capture]')){let img=f.querySelector('img');if(!img)continue;function show(){if(img.naturalWidth>0)f.hidden=false}img.addEventListener('load',show,{once:true});img.addEventListener('error',()=>{f.hidden=true},{once:true});if(img.complete)show()}})();
