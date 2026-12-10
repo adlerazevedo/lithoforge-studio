@@ -4,7 +4,9 @@
 
 ## Manual e apoio
 
-[Manual completo de instruções](manual.html), com índice e impressão/salvamento PDF pelo navegador. [Apoio voluntário via Pix](support.html). A chave e o beneficiário ainda não foram fornecidos; pagamentos permanecem indisponíveis até o preenchimento autorizado de `pix-config.js`. O pop-up inicial pode ser dispensado e reaberto pelo botão Ajuda. Nenhuma contribuição é obrigatória.
+[Manual completo de instruções](manual.html), com índice e impressão/salvamento PDF pelo navegador. [Apoio voluntário via Pix](support.html). A chave aleatória autorizada está disponível na página de apoio; confira o beneficiário no aplicativo bancário antes de confirmar. Não há intermediário de pagamento no site. O pop-up inicial pode ser dispensado e reaberto pelo botão Ajuda. Nenhuma contribuição é obrigatória.
+
+**Propostas e colaborações:** Adler Lima Botelho de Azevedo — [adler.azevedo.eng@gmail.com](mailto:adler.azevedo.eng@gmail.com).
 
 ## Fluxo de trabalho
 
