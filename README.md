@@ -1,3 +1,39 @@
+# LithoForge Studio 2.3 — interface unificada
+
+**[Abrir aplicação](https://adlerazevedo.github.io/lithoforge-studio/)** · processamento local, sem upload de fotografias. O único ponto de entrada é `index.html`. As rotas antigas `studio.html` e `k1.html` redirecionam para ele. Os motores anteriores permanecem como módulos internos. Os documentos README-v2.md e README-k1.md descrevem versões históricas e não são instruções da interface atual.
+
+## Fluxo de trabalho
+
+Selecione o tipo de projeto no topo: litofania monocromática, CMYK experimental, luminária de quatro faces, acessórios ou calibração. Na coluna esquerda estão imagem, tratamento, modelo e impressão. No centro há um único visualizador; à direita, fabricação, auditoria e exportação. Painéis recolhíveis e layout adaptável a telas menores. Paleta: fundo #0F1720, painel #17212B, superfície #1E2936, contornos #2B3947, texto #EAF2F8, secundário #9FB0BF, marca #14B8A6. A fotografia original permanece colorida e inalterada.
+
+## Tratamento nativo
+
+Brilho, contraste, gama, saturação, balanço quente/frio, canais RGB/luminância, contraste automático, negativo, nitidez, mediana 3×3, redução de ruído bilateral, bilateral seletivo, Gaussiano, detecção de picos por apoio da vizinhança, suavização de espessura e limitação de gradiente axial. Os controles de raio Gaussiano e suavização são expressos em mm, convertidos para pixels na grade; o raio do núcleo é limitado a 24 amostras por eixo. Zero desativa o filtro correspondente. Presets: retrato anti-espinhos, sem suavização, flash forte, baixa luz, pele e retratos, suave e detalhado. Os valores são sugestões iniciais, não parâmetros calibrados.
+
+Ordem monocromática: enquadramento físico → ajuste RGB → luminância → filtros tonais/espaciais → espessura → anti-picos → suavização → limitador axial → conversão de volta para luminância → geração da peça com moldura. O limitador calcula envelopes inferior e superior e usa a média. A mediana anti-pico verifica apoio dos vizinhos para evitar apagar linhas finas; não reconhece rostos. O limite de gradiente refere-se à grade da imagem nos dois eixos, não à inclinação radial de superfícies curvas ou à transição da moldura. A reamostragem e a triangulação podem alterar a inclinação entre vértices, especialmente em curvas. A prévia usa outra grade: os resultados não são uma certificação da malha final. CMYK utiliza o tratamento tonal RGB; filtros de espessura são exclusivos de litofanias monocromáticas.
+
+Visualizador: 3D simplificado, luz aproximada, original colorido, cor tratada, comparação tonal antes/depois, mapa de espessura e de gradiente; montagem para luminárias. A comparação tonal usa o mesmo enquadramento. A resolução da prévia não limita a resolução de exportação. O pré-processamento de imagens grandes e a alocação de memória ainda dependem do navegador; filtros de exportação e geração HD são executados em Web Workers.
+
+## Fabricação
+
+- 12 famílias geométricas: retângulo, elipse, coração estilizado, hexágono, octógono, esfera fechada, arco, cilindro, faixa esférica, vaso, sino, abóbora.
+- Retângulo: motor K1 com passos independentes a partir de 0,04 mm, triangulação uniforme (padrão) ou adaptativa, STL em blocos e 3MF DEFLATE. Perfil K1 0,08 mm e experimental 0,04 mm; outros perfis e mesa personalizável. Camada, bico e velocidade são informações para fatiar; não são G-code.
+- Limites retangulares preservados: até 16 milhões de amostras / 1,6 GB de STL uniforme, 450 MB por Blob; acima disso, gravação direta em disco em navegador compatível. Adaptativo: 6,5 milhões de amostras / 1,2 milhão de células. 3MF compactado: 2 milhões de faces. Nenhuma redução silenciosa de resolução. Exportação real >1 GB e impressão 0,04 mm não verificadas fisicamente.
+- Elipse, coração, polígonos e esfera fechada: STL HD isotrópico a partir de 0,05 mm, até 4,1 milhões de amostras e 450 MB. Arco, cilindro, faixa esférica, vaso, sino e abóbora: motor clássico, passos independentes, até 1,1 milhão de amostras; relevo interno/externo nos formatos fechados. A espessura radial não é igual à normal em todas as curvas.
+- Luminária: quatro imagens, painéis, base e tampa; STL HD por painel; kit completo exportado na resolução de prévia. CMYK, acessórios, cupons e OBJ/ZIP usam a malha de prévia, exceto os cupons K1 dedicados. Esfera fechada e CMYK são experimentais.
+- Estimativas de massa, volume de impressão, camadas, triângulos e brim. Auditoria da prévia: arestas abertas, não manifold, faces degeneradas e volume; teste adicional de autointerseção limitado. Não substitui ensaio de fatiamento e impressão.
+- Projetos JSON v2 com fotos incorporadas e ajustes de impressão. Importação dos projetos clássicos v1 e parâmetros K1 v2.2 com migração dos campos suportados (espelhamento vertical clássico não preservado). Perfil óptico por regressão Beer–Lambert e cupons 0,04/0,08/0,12 mm.
+
+## Testes e implantação
+
+Testes de execução JavaScript neste ambiente: 3.007 verificações de filtros/gradientes, preservação de linha fina, imutabilidade da entrada, tamanho do STL filtrado, sintaxe dos Workers e IDs de interface. Um teste de integração com DOM e Canvas simulados gerou malhas para as 12 formas e os quatro outros tipos de projeto, com topologia aprovada. Teste real Chromium/Playwright configurado em `tests/unified-browser.test.cjs`, ainda sujeito ao resultado do CI; `tests/filters.test.cjs` cobre filtros e integração geométrica. Mantidos os testes dos motores HD/K1. Testes antigos de páginas separadas foram substituídos no CI. Não há ensaio físico de impressão ou validação real em fatiador nesta atualização.
+
+A aplicação usa HTML, CSS, JavaScript, Canvas e Workers, sem dependências remotas em execução. GitHub Pages: branch main, raiz. PWA após carregamento inicial bem-sucedido em HTTPS. Para executar localmente: `python -m http.server 8000` e abra `http://localhost:8000/`. Não envie fotos pessoais ao repositório.
+
+## Histórico
+
+O conteúdo anterior a seguir foi mantido para referência das versões 2.1/2.2; links antigos redirecionam à interface única.
+
 # LithoForge Studio
 
 **2.2:** [K1 Studio](k1.html) — [documentação Creality K1](README-k1.md), passos independentes a partir de 0,04 mm, malha adaptativa, STL em disco e 3MF compactado.
