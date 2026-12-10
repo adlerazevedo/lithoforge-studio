@@ -18,6 +18,7 @@ jobs:
         env:
           LITHO_FULL_HD: '1'
       - run: node tests/filters.test.cjs
+      - run: node tests/manual.test.cjs
       - run: npm install --no-save playwright@1.57.0
       - run: npx playwright install --with-deps chromium
       - run: node tests/unified-browser.test.cjs
