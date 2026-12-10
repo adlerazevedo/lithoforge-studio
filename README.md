@@ -2,6 +2,10 @@
 
 **[Abrir aplicação](https://adlerazevedo.github.io/lithoforge-studio/)** · processamento local, sem upload de fotografias. O único ponto de entrada é `index.html`. As rotas antigas `studio.html` e `k1.html` redirecionam para ele. Os motores anteriores permanecem como módulos internos. Os documentos README-v2.md e README-k1.md descrevem versões históricas e não são instruções da interface atual.
 
+## Manual e apoio
+
+[Manual completo de instruções](manual.html), com índice e impressão/salvamento PDF pelo navegador. [Apoio voluntário via Pix](support.html). A chave e o beneficiário ainda não foram fornecidos; pagamentos permanecem indisponíveis até o preenchimento autorizado de `pix-config.js`. O pop-up inicial pode ser dispensado e reaberto pelo botão Ajuda. Nenhuma contribuição é obrigatória.
+
 ## Fluxo de trabalho
 
 Selecione o tipo de projeto no topo: litofania monocromática, CMYK experimental, luminária de quatro faces, acessórios ou calibração. Na coluna esquerda estão imagem, tratamento, modelo e impressão. No centro há um único visualizador; à direita, fabricação, auditoria e exportação. Painéis recolhíveis e layout adaptável a telas menores. Paleta: fundo #0F1720, painel #17212B, superfície #1E2936, contornos #2B3947, texto #EAF2F8, secundário #9FB0BF, marca #14B8A6. A fotografia original permanece colorida e inalterada.
