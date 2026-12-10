@@ -342,5 +342,6 @@ const LITHO_EN={
   "Solicitar alternativa internacional": "Request an international option",
   "Idioma / Language": "Language / Idioma",
   "Manual completo de instruções": "Complete user manual",
-  "Idioma do navegador": "Browser language"
+  "Idioma do navegador": "Browser language",
+  "LithoForge Studio 2.4 · aplicação unificada": "LithoForge Studio 2.4 · unified application"
 };
