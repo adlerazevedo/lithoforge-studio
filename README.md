@@ -6,6 +6,12 @@ Português (Brasil) e inglês: seleção inicial pelo idioma do navegador (ingl�
 
 Doações: Pix brasileiro permanece ativo. PayPal, Stripe (cartões), GitHub Sponsors e Ko-fi têm integração por links HTTPS oficiais em `pix-config.js`; ficam desativados enquanto não houver URLs de recebimento fornecidas pelo titular. A página oferece contato para alternativas internacionais. Não há processamento de cartões, cobrança automática, conversão de moeda, criação de conta nem confirmação de recebimento na aplicação. Tarifas e moedas dependem do provedor e do país.
 
+## Illustrated documentation / Documentação ilustrada
+
+[Manual PT-BR](manual.html?lang=pt) · [English manual](manual-en.html?lang=en). Cada edição contém 64 figuras numeradas (32 exemplos calculados por motores/modelos e 32 diagramas), 12 capítulos, legendas, referências cruzadas, catálogo das 12 formas e exemplos de filtros sobre dados sintéticos. As figuras são SVG locais, compartilhadas entre idiomas. Nenhuma foto pessoal é usada. Diagramas não representam capturas reais ou impressões físicas.
+
+O workflow [Illustrated manual](.github/workflows/manual.yml) captura oito telas reais por idioma, verifica a renderização dos SVG, gera PDFs A4, executa inspeção estrutural e renderiza a primeira página. Publica somente os arquivos gerados no diretório `manual-captures/` quando a execução é bem-sucedida na branch main (sem force push). Os links de captura/PDF só aparecem após o manifesto ser publicado. Os artefatos também ficam na execução do GitHub Actions. O PDF pode ser impresso diretamente pelo navegador. A disponibilidade no GitHub Pages depende do deploy; screenshots/PDFs não devem ser considerados validados antes do resultado desse workflow.
+
 ## Documentation / Documentação anterior
 
 # LithoForge Studio 2.3 — interface unificada
