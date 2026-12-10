@@ -1,3 +1,13 @@
+# LithoForge Studio 2.5 — multilingual edition
+
+[Application](https://adlerazevedo.github.io/lithoforge-studio/) · [Support](support.html)
+
+Nine interface languages: Portuguese (Brazil), English, Simplified Chinese, Japanese, Hindi, German, Russian, French and Spanish. Browser language detection, manual selector and local preference are supported. Unsupported languages use English. Chinese currently uses Simplified Chinese for all Chinese locale variants. Language changes reload the application after confirmation; save projects first.
+
+All 345 entries in the existing interface catalog are localized in the seven new languages (2,415 translated entries). This does not imply that every internal engine diagnostic or dynamic phrase is covered. Complete illustrated technical manuals remain Portuguese and English (64 figures, 12 chapters). The seven other languages include explicitly labelled illustrated quick guides (12 chapters, 29 figures) with full reference links. They can be printed via the browser; full technical translations and separately generated localized PDFs are not yet available. Pix and the configured international-provider placeholders retain their existing behavior; no new payment accounts have been activated. Translations have not been independently reviewed by native technical editors.
+
+## Previous documentation
+
 # LithoForge Studio 2.4 — international edition
 
 [Open application](https://adlerazevedo.github.io/lithoforge-studio/) · [English manual](manual-en.html?lang=en) · [Manual em português](manual.html?lang=pt) · [Support / Apoio](support.html)
