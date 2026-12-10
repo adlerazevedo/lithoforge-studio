@@ -1,0 +1,52 @@
+name: Illustrated manual — screenshots and PDF
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'manual.html'
+      - 'manual-en.html'
+      - 'manual-figures.svg'
+      - 'manual-illustrated.css'
+      - 'manual-illustrated.js'
+      - 'tests/manual-capture.cjs'
+      - '.github/workflows/manual.yml'
+permissions:
+  contents: write
+concurrency:
+  group: lithoforge-manual-main
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright@1.57.0
+      - run: npx playwright install --with-deps chromium
+      - run: node tests/manual-capture.cjs
+      - name: PDF structural and rendering checks
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          for f in manual-captures/*.pdf; do
+            pdfinfo "$f"
+            pdftotext "$f" - | grep -i -m1 LithoForge
+            pdftoppm -f 1 -l 1 -scale-to 1000 -png "$f" "${f%.pdf}-preview"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LithoForge-illustrated-manuals
+          path: manual-captures/
+      - name: Publish only generated documentation files
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add manual-captures/manifest.js manual-captures/pt/*.png manual-captures/en/*.png manual-captures/*.pdf
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "docs: publish verified browser captures and bilingual PDFs"
+          git push origin HEAD:main
