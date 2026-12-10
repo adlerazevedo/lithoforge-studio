@@ -1192,7 +1192,7 @@ const LITHO_GLOBAL_GUIDES={
           },
           {
             "id": "fit-diagnosis",
-            "text": "Fichier trop grand : augmentez le pas ou choisissez adaptatif. Mauvais encaje : imprimez un échantillon et ajustez le jeu. Pas de photos privées dans les rapports."
+            "text": "Fichier trop grand : augmentez le pas ou choisissez adaptatif. Mauvais ajustement : imprimez un échantillon et ajustez le jeu. Pas de photos privées dans les rapports."
           }
         ]
       },
