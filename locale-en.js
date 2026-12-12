@@ -414,5 +414,20 @@ const LITHO_EN={
   "Arco ogival": "Pointed arch",
   "Vista explodida": "Exploded view",
   "Difusor curvo: exportação na malha gerada.": "Curved diffuser: export at generated mesh resolution.",
-  "Fonte LED disponível somente na caixa de luz": "LED source available only for lightbox"
+  "Fonte LED disponível somente na caixa de luz": "LED source available only for lightbox",
+  "Treliça arquitetônica": "Architectural screen",
+  "Canal para fita LED": "LED strip channel",
+  "Bandeja para painel LED": "LED board tray",
+  "Guia de cabo": "Cable guide",
+  "Calços para passagem de cabo": "Cable clearance feet",
+  "Cupons de encaixe": "Fit coupons",
+  "Grampo de borda experimental": "Experimental edge clamp",
+  "Passo do padrão (mm)": "Pattern pitch (mm)",
+  "Largura da fita LED (mm)": "LED strip width (mm)",
+  "Profundidade da fita (mm)": "Strip channel depth (mm)",
+  "ZIP HD — kit plano": "HD ZIP — planar kit",
+  "Painel STL HD: face selecionada. ZIP HD: todos os painéis planos; estrutura na malha gerada.": "HD STL: selected panel. HD ZIP: all planar panels; structure at generated mesh resolution.",
+  "Arco ogival: STL na malha gerada; discretização polar limitada, não HD uniforme.": "Pointed arch: STL at generated mesh resolution; bounded polar sampling, not uniform HD.",
+  "ZIP HD: limite 3,8 GB; aumente o passo.": "HD ZIP: 3.8 GB limit; increase sampling step.",
+  "ZIP HD acima de 120 MB: ative gravação direta.": "HD ZIP over 120 MB: enable direct-to-disk export."
 };
