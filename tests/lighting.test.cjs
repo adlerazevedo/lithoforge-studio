@@ -1,0 +1,7 @@
+'use strict';
+const assert=require('node:assert/strict'),E=require('../engine-v2.js'),L=require('../lighting-engine.js');
+const p={w:100,h:130,max:3.2,frame:4,tol:.3,wall:4,base:4,depth:5,hole:25,styleDepth:2,mountD:59,cableD:10,mountDepth:1.5,ledType:'puck'};
+let checked=0;function audit(m){let a=E.audit(m);assert.ok(a.ok,JSON.stringify(a));checked++}
+for(let style of Object.keys(L.styles)){let s={...p,style};audit(L.frame(s));for(let ledType of ['puck','e14','e27','custom'])audit(L.mount({...s,ledType}));for(let family of ['triangle','square','pentagon','hexagon','octagon']){let a=L.lamp({...s,family},(w,h,i)=>E.panel({w,h,n:5,m:6,shape:'rect'},()=>4,'Panel '+i));assert.equal(a.raw.length,a.q.n+2);assert.equal(a.assembled.length,a.raw.length);assert.ok(Math.abs(a.q.slot-4.6)<1e-9);for(let m of a.raw)audit(m);assert.ok(a.assembled.every(m=>E.audit(m).ok));}}
+let a=L.lamp({...p,style:'minimal',family:'square'},(w,h,i)=>E.panel({w,h,n:5,m:6,shape:'rect'},()=>4,'Panel '+i));for(let m of a.raw.slice(0,2)){let r=E.intersectionAudit(m,100000);assert.ok(r.complete&&r.hits.length===0)}
+assert.throws(()=>L.plan({...p,w:60,mountD:59,family:'square'}));assert.throws(()=>L.plan({...p,base:1,mountDepth:1.5,family:'square'}));assert.throws(()=>L.mount({...p,cableD:150}));assert.equal(checked,656);console.log('OK: 656 individual mesh audits; assembly topology; two bounded self-intersection checks; rejected incompatible mounts');
