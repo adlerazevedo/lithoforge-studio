@@ -435,7 +435,15 @@ const LITHO_LOCALES={
     "Caixa de luz quádrupla": "四照片灯箱",
     "Verificar contatos entre peças": "检查部件接触",
     "Verificação de contatos concluída.": "接触检查完成。",
-    "Verificação de contatos inconclusiva.": "接触检查未得结论。"
+    "Verificação de contatos inconclusiva.": "接触检查未得结论。",
+    "Cúpula pendente — difusor": "吊灯罩（扩散罩）",
+    "Torre de piso — difusor": "落地灯塔（扩散罩）",
+    "Arandela — módulo decorativo": "壁灯装饰模块",
+    "Difusor STL HD": "扩散罩 HD STL",
+    "ZIP HD — kit completo": "HD ZIP — 完整套件",
+    "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "HD STL：曲面扩散罩。HD ZIP：高清扩散罩及生成网格结构。",
+    "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "HD 扩散罩：800 万采样点或 1.6 GB 上限。增大间距。",
+    "Difusor decorativo: use luminária comercial independente.": "装饰扩散罩：使用独立商用灯具。"
   },
   "ja": {
     "Tipo de projeto": "プロジェクトの種類",
@@ -872,7 +880,15 @@ const LITHO_LOCALES={
     "Caixa de luz quádrupla": "4枚写真ライトボックス",
     "Verificar contatos entre peças": "部品間の接触検査",
     "Verificação de contatos concluída.": "接触検査完了。",
-    "Verificação de contatos inconclusiva.": "接触検査は未確定。"
+    "Verificação de contatos inconclusiva.": "接触検査は未確定。",
+    "Cúpula pendente — difusor": "ペンダント用シェード",
+    "Torre de piso — difusor": "フロアタワー用シェード",
+    "Arandela — módulo decorativo": "壁灯装飾モジュール",
+    "Difusor STL HD": "シェード HD STL",
+    "ZIP HD — kit completo": "HD ZIP — 全キット",
+    "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "HD STL：曲面シェード。HD ZIP：HDシェードと生成メッシュの構造。",
+    "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "HDシェード：800万サンプルまたは1.6 GB上限。間隔を増やしてください。",
+    "Difusor decorativo: use luminária comercial independente.": "装飾シェード：独立した市販照明器具を使用。"
   },
   "hi": {
     "Tipo de projeto": "प्रोजेक्ट प्रकार",
@@ -1309,7 +1325,15 @@ const LITHO_LOCALES={
     "Caixa de luz quádrupla": "चार फ़ोटो लाइटबॉक्स",
     "Verificar contatos entre peças": "भागों के संपर्क जाँचें",
     "Verificação de contatos concluída.": "संपर्क जाँच पूरी।",
-    "Verificação de contatos inconclusiva.": "संपर्क जाँच अनिर्णीत।"
+    "Verificação de contatos inconclusiva.": "संपर्क जाँच अनिर्णीत।",
+    "Cúpula pendente — difusor": "पेंडेंट डिफ्यूज़र",
+    "Torre de piso — difusor": "फ़्लोर टावर डिफ्यूज़र",
+    "Arandela — módulo decorativo": "दीवार लैंप सजावटी मॉड्यूल",
+    "Difusor STL HD": "डिफ्यूज़र HD STL",
+    "ZIP HD — kit completo": "HD ZIP — पूरा किट",
+    "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "HD STL: वक्र डिफ्यूज़र। HD ZIP: HD डिफ्यूज़र और निर्मित मेश संरचना।",
+    "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "HD डिफ्यूज़र: 80 लाख नमूने या 1.6 GB सीमा। अंतर बढ़ाएँ।",
+    "Difusor decorativo: use luminária comercial independente.": "सजावटी डिफ्यूज़र: स्वतंत्र व्यावसायिक लैंप उपयोग करें।"
   },
   "de": {
     "Tipo de projeto": "Projekttyp",
@@ -1746,7 +1770,15 @@ const LITHO_LOCALES={
     "Caixa de luz quádrupla": "Lichtbox für vier Fotos",
     "Verificar contatos entre peças": "Bauteilkontakte prüfen",
     "Verificação de contatos concluída.": "Kontaktprüfung abgeschlossen.",
-    "Verificação de contatos inconclusiva.": "Kontaktprüfung nicht eindeutig."
+    "Verificação de contatos inconclusiva.": "Kontaktprüfung nicht eindeutig.",
+    "Cúpula pendente — difusor": "Pendelschirm — Diffusor",
+    "Torre de piso — difusor": "Stehleuchtenturm — Diffusor",
+    "Arandela — módulo decorativo": "Wandleuchte — Dekormodul",
+    "Difusor STL HD": "Diffusor HD-STL",
+    "ZIP HD — kit completo": "HD-ZIP — kompletter Satz",
+    "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "HD-STL: gekrümmter Diffusor. HD-ZIP: HD-Diffusor und Struktur im erzeugten Netz.",
+    "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "HD-Diffusor: 8 Mio. Abtastpunkte oder 1,6 GB Grenze. Schritt erhöhen.",
+    "Difusor decorativo: use luminária comercial independente.": "Dekorativer Diffusor: unabhängige handelsübliche Leuchte verwenden."
   },
   "ru": {
     "Tipo de projeto": "Тип проекта",
@@ -2183,7 +2215,15 @@ const LITHO_LOCALES={
     "Caixa de luz quádrupla": "Лайтбокс на четыре фото",
     "Verificar contatos entre peças": "Проверить контакты деталей",
     "Verificação de contatos concluída.": "Проверка контактов завершена.",
-    "Verificação de contatos inconclusiva.": "Проверка контактов не дала результата."
+    "Verificação de contatos inconclusiva.": "Проверка контактов не дала результата.",
+    "Cúpula pendente — difusor": "Рассеиватель подвесного светильника",
+    "Torre de piso — difusor": "Напольная башня — рассеиватель",
+    "Arandela — módulo decorativo": "Бра — декоративный модуль",
+    "Difusor STL HD": "Рассеиватель STL HD",
+    "ZIP HD — kit completo": "HD ZIP — полный комплект",
+    "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "HD STL: криволинейный рассеиватель. HD ZIP: HD-рассеиватель и конструкция в созданной сетке.",
+    "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "HD-рассеиватель: предел 8 млн отсчётов или 1,6 ГБ. Увеличьте шаг.",
+    "Difusor decorativo: use luminária comercial independente.": "Декоративный рассеиватель: используйте отдельный серийный светильник."
   },
   "fr": {
     "Tipo de projeto": "Type de projet",
@@ -2620,7 +2660,15 @@ const LITHO_LOCALES={
     "Caixa de luz quádrupla": "Caisson lumineux quatre photos",
     "Verificar contatos entre peças": "Vérifier les contacts des pièces",
     "Verificação de contatos concluída.": "Vérification des contacts terminée.",
-    "Verificação de contatos inconclusiva.": "Vérification des contacts non concluante."
+    "Verificação de contatos inconclusiva.": "Vérification des contacts non concluante.",
+    "Cúpula pendente — difusor": "Abat-jour suspendu — diffuseur",
+    "Torre de piso — difusor": "Tour de sol — diffuseur",
+    "Arandela — módulo decorativo": "Applique — module décoratif",
+    "Difusor STL HD": "Diffuseur STL HD",
+    "ZIP HD — kit completo": "ZIP HD — kit complet",
+    "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "STL HD : diffuseur courbe. ZIP HD : diffuseur HD et structure au maillage généré.",
+    "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "Diffuseur HD : limite de 8 millions d’échantillons ou 1,6 Go. Augmentez le pas.",
+    "Difusor decorativo: use luminária comercial independente.": "Diffuseur décoratif : utilisez un luminaire commercial indépendant."
   },
   "es": {
     "Tipo de projeto": "Tipo de proyecto",
@@ -3057,6 +3105,14 @@ const LITHO_LOCALES={
     "Caixa de luz quádrupla": "Caja de luz cuádrupla",
     "Verificar contatos entre peças": "Verificar contactos entre piezas",
     "Verificação de contatos concluída.": "Verificación de contactos concluida.",
-    "Verificação de contatos inconclusiva.": "Verificación de contactos no concluyente."
+    "Verificação de contatos inconclusiva.": "Verificación de contactos no concluyente.",
+    "Cúpula pendente — difusor": "Pantalla colgante — difusor",
+    "Torre de piso — difusor": "Torre de pie — difusor",
+    "Arandela — módulo decorativo": "Aplique — módulo decorativo",
+    "Difusor STL HD": "Difusor STL HD",
+    "ZIP HD — kit completo": "ZIP HD — kit completo",
+    "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "STL HD: difusor curvo. ZIP HD: difusor HD y estructura en malla generada.",
+    "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "Difusor HD: límite de 8 millones de muestras o 1,6 GB. Aumente el paso.",
+    "Difusor decorativo: use luminária comercial independente.": "Difusor decorativo: use luminaria comercial independiente."
   }
 };
