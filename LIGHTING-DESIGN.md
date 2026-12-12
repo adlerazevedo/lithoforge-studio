@@ -1,4 +1,22 @@
-# LithoForge Lighting — projeto técnico 2.6
+# LithoForge Lighting 2.6 — evolução paramétrica
+
+## Implementação ampliada
+A mesma interface contém 14 opções de família: quadrangular clássica, cinco famílias poligonais modulares (3, 4, 5, 6 e 8 faces), sete difusores curvos (cilindro 360°, cônica, cúpula, esfera aberta, vaso, sino, torre ondulada) e caixa de luz fotográfica. A esfera aberta e a cúpula são perfis de revolução de extremidades abertas, não esferas matemáticas fechadas. A largura nominal das famílias curvas é diâmetro de referência; dimensões finais incluem base, paredes e ornamentos.
+
+A biblioteca contém 28 perfis ornamentais radiais calculados: 16 iniciais e mourisco, marroquino, steampunk, rústico, boho, retrô, Bauhaus, cyberpunk, costeiro, neoclássico, wabi-sabi e abstrato. Os nomes são referências estéticas; os motivos são simplificados. Não há ainda biblioteca completa de rendilhados arquitetônicos, volutas ou treliças Voronoi. A moldura com rebaixo pode ter cinco contornos: retângulo, elipse, hexágono, octógono e arco ogival poligonal. Para os contornos especiais, o painel deve corresponder ao assento; não há exportador de litofania ogival dedicado.
+
+O kit curvo contém base, difusor contínuo e tampa, com colares de espessura definida. O kit caixa de luz contém moldura, painel retangular e caixa traseira, com encaixe deslizante e abertura de cabo. Suportes circulares medidos para discos LED, E14/E27 e módulos comerciais são parametrizáveis. Painel LED e fita na caixa de luz são opções de envelope/iluminação, sem fixadores ou canal dedicado. Não há contatos elétricos, alívio de tração, travas positivas, pés integrados, certificação ou potência térmica validada.
+
+A visualização montada e explodida e o ZIP de projeto avançado incluem STL individual, BOM, CSV dimensional, JSON paramétrico, desenho nominal SVG, vistas SVG calculadas, relatório analítico de folgas e instruções. A checagem de mesa considera cada peça plana e brim. A malha curva usa discretização gerada limitada; HD individual permanece disponível para painéis planos. Exportação HD integral de kits não está implementada.
+
+## Evidência
+1321 auditorias de malhas individuais e 1932 asserções computacionais foram executadas sobre o motor ampliado, incluindo topologia de peças na montagem, dimensões nominais, relatórios, rejeição de componentes incompatíveis e dois testes limitados de autointerseção. Não equivalem a teste de colisão entre componentes, teste de montagem ou certificação. O pipeline CI inclui regressão de navegador. Manuais PT/EN foram ampliados com três ilustrações inseridas no texto (duas calculadas, uma esquemática). Os controles novos têm catálogo em nove idiomas; diagnósticos internos e guias completos adicionais ainda não foram integralmente localizados.
+
+## Limites de liberação
+Protótipos de mesa/caixas de luz apenas. Pendentes: travamento e retenção física, passagem externa de cabo e pés, dissipação e ventilação dimensionadas, fixadores específicos de painéis/fita, testes em fatiador e impressão, validação física e térmica, instalação elétrica qualificada, arandelas e pendentes certificados, piso/haste, molduras multiplacas, padrões arquitetônicos avançados e versão de alta resolução de kit completo. Não usar como instrução de instalação elétrica. Evitar improvisação de componentes; preferir módulos de baixa tensão e fonte comercial certificada.
+
+## Especificação e referências anteriores
+
 ## Estado e objetivo
 Preview de desenvolvimento: um único workspace, gerador autoral paramétrico de molduras e luminárias, com separação entre forma, ornamentação, fotografia, encaixes e fonte luminosa. Não é uma certificação elétrica, térmica ou de produto. A inspiração é funcional; nenhum STL de terceiro é copiado.
 ## Referências de mercado
