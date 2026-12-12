@@ -1,3 +1,15 @@
+# LithoForge 2.7 — Fabrication preview
+
+Experimental fabrication extension, in the same workspace. Adds two- and four-photo rectangular lightboxes (16 lamp-family options total), a matching pointed-arch photographic panel, seven independent fabrication accessory types, and a bounded inter-part triangle-contact audit. The multi-photo frames have fixed divider geometry, not the radial-style ornaments.
+
+The new HD ZIP writes every flat photo panel sequentially using the requested uniform X/Y spacing and the existing filtered K1 engine. Structural parts use their generated mesh. Output is uncompressed ZIP32 with CRC and data descriptors; direct-to-disk uses compatible desktop browsers, with a 3.8 GB planned ceiling and a 120 MB memory-only guard. Curved shades and ogival panels are not handled by the flat HD kit exporter. Individual part dimensions and actual slicing must be verified; no G-code is generated.
+
+Accessories: perforated architectural screen, LED strip U-channel, board tray, open cable guide (not strain relief), four external fixation spacers, five clearance coupons, and an experimental edge clamp for commercial fasteners. These are separate pieces, not automatic load-rated fasteners, and require physical testing. Decorative screens use seven pattern families (other styles use a generic geometric pattern). No claim of support strength, thermal safety, electrical compliance, or installation certification.
+
+The surface contact audit uses bounded BVH triangle-pair tests. Touching and intersecting surfaces are both candidates; containment, insertion path, deformation and structural loads are not tested. A result with no candidate is not a physical fit certificate.
+
+See [FABRICATION.md](FABRICATION.md) for parameters and acceptance boundaries.
+
 # LithoForge 2.6 — Lighting expanded preview (experimental)
 
 [Lighting design specification](LIGHTING-DESIGN.md). Adds 14 lamp family choices (classic, five modular polygonal options, seven curved shades and a rectangular lightbox), 28 decorative radial profiles, five recessed frame outlines and configurable mechanical LED mounts inside the existing workspace. Assembly/exploded views and ZIP engineering documentation are generated from model data. Advanced kit ZIP includes BOM, nominal part dimensions, editable JSON, SVG dimensional and assembly views, analytical fit report and assembly guidance. No electrical certification, thermal validation, final retention or cable strain relief. Full professional family expansion, wall/pendant mounting and complete HD kits remain pending. See specification for references, scope and verification criteria.
