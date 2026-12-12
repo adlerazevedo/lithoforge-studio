@@ -434,5 +434,13 @@ const LITHO_EN={
   "Caixa de luz quádrupla": "Four-photo lightbox",
   "Verificar contatos entre peças": "Check inter-part contacts",
   "Verificação de contatos concluída.": "Contact audit completed.",
-  "Verificação de contatos inconclusiva.": "Contact audit inconclusive."
+  "Verificação de contatos inconclusiva.": "Contact audit inconclusive.",
+  "Cúpula pendente — difusor": "Pendant shade — diffuser",
+  "Torre de piso — difusor": "Floor tower — diffuser",
+  "Arandela — módulo decorativo": "Wall light — decorative module",
+  "Difusor STL HD": "HD diffuser STL",
+  "ZIP HD — kit completo": "HD ZIP — complete kit",
+  "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "HD STL: curved diffuser. HD ZIP: HD diffuser and structure at generated resolution.",
+  "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "HD diffuser: 8 million samples or 1.6 GB limit. Increase spacing.",
+  "Difusor decorativo: use luminária comercial independente.": "Decorative diffuser: use independent commercial lighting hardware."
 };
