@@ -429,5 +429,10 @@ const LITHO_EN={
   "Painel STL HD: face selecionada. ZIP HD: todos os painéis planos; estrutura na malha gerada.": "HD STL: selected panel. HD ZIP: all planar panels; structure at generated mesh resolution.",
   "Arco ogival: STL na malha gerada; discretização polar limitada, não HD uniforme.": "Pointed arch: STL at generated mesh resolution; bounded polar sampling, not uniform HD.",
   "ZIP HD: limite 3,8 GB; aumente o passo.": "HD ZIP: 3.8 GB limit; increase sampling step.",
-  "ZIP HD acima de 120 MB: ative gravação direta.": "HD ZIP over 120 MB: enable direct-to-disk export."
+  "ZIP HD acima de 120 MB: ative gravação direta.": "HD ZIP over 120 MB: enable direct-to-disk export.",
+  "Caixa de luz dupla": "Two-photo lightbox",
+  "Caixa de luz quádrupla": "Four-photo lightbox",
+  "Verificar contatos entre peças": "Check inter-part contacts",
+  "Verificação de contatos concluída.": "Contact audit completed.",
+  "Verificação de contatos inconclusiva.": "Contact audit inconclusive."
 };
