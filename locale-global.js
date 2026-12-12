@@ -430,7 +430,12 @@ const LITHO_LOCALES={
     "Painel STL HD: face selecionada. ZIP HD: todos os painéis planos; estrutura na malha gerada.": "HD STL：所选面板。HD ZIP：所有平面板；结构使用生成网格。",
     "Arco ogival: STL na malha gerada; discretização polar limitada, não HD uniforme.": "尖拱：按生成网格导出 STL；有限极坐标采样，非均匀 HD。",
     "ZIP HD: limite 3,8 GB; aumente o passo.": "HD ZIP：3.8 GB 上限；增大步长。",
-    "ZIP HD acima de 120 MB: ative gravação direta.": "HD ZIP 超过120 MB：启用直接写盘。"
+    "ZIP HD acima de 120 MB: ative gravação direta.": "HD ZIP 超过120 MB：启用直接写盘。",
+    "Caixa de luz dupla": "双照片灯箱",
+    "Caixa de luz quádrupla": "四照片灯箱",
+    "Verificar contatos entre peças": "检查部件接触",
+    "Verificação de contatos concluída.": "接触检查完成。",
+    "Verificação de contatos inconclusiva.": "接触检查未得结论。"
   },
   "ja": {
     "Tipo de projeto": "プロジェクトの種類",
@@ -862,7 +867,12 @@ const LITHO_LOCALES={
     "Painel STL HD: face selecionada. ZIP HD: todos os painéis planos; estrutura na malha gerada.": "HD STL：選択面。HD ZIP：全平面パネル、構造は生成メッシュ。",
     "Arco ogival: STL na malha gerada; discretização polar limitada, não HD uniforme.": "尖頭アーチ：生成メッシュSTL、極座標サンプリング上限あり。",
     "ZIP HD: limite 3,8 GB; aumente o passo.": "HD ZIP：3.8 GB上限。間隔を増やしてください。",
-    "ZIP HD acima de 120 MB: ative gravação direta.": "HD ZIPが120 MB超：直接保存を有効化。"
+    "ZIP HD acima de 120 MB: ative gravação direta.": "HD ZIPが120 MB超：直接保存を有効化。",
+    "Caixa de luz dupla": "2枚写真ライトボックス",
+    "Caixa de luz quádrupla": "4枚写真ライトボックス",
+    "Verificar contatos entre peças": "部品間の接触検査",
+    "Verificação de contatos concluída.": "接触検査完了。",
+    "Verificação de contatos inconclusiva.": "接触検査は未確定。"
   },
   "hi": {
     "Tipo de projeto": "प्रोजेक्ट प्रकार",
@@ -1294,7 +1304,12 @@ const LITHO_LOCALES={
     "Painel STL HD: face selecionada. ZIP HD: todos os painéis planos; estrutura na malha gerada.": "HD STL: चयनित पैनल। HD ZIP: सभी सपाट पैनल; संरचना निर्मित मेश में।",
     "Arco ogival: STL na malha gerada; discretização polar limitada, não HD uniforme.": "नुकीला मेहराब: निर्मित मेश STL; सीमित ध्रुवीय सैंपलिंग, समान HD नहीं।",
     "ZIP HD: limite 3,8 GB; aumente o passo.": "HD ZIP: 3.8 GB सीमा; अंतर बढ़ाएँ।",
-    "ZIP HD acima de 120 MB: ative gravação direta.": "HD ZIP 120 MB से अधिक: सीधे डिस्क सक्षम करें।"
+    "ZIP HD acima de 120 MB: ative gravação direta.": "HD ZIP 120 MB से अधिक: सीधे डिस्क सक्षम करें।",
+    "Caixa de luz dupla": "दो फ़ोटो लाइटबॉक्स",
+    "Caixa de luz quádrupla": "चार फ़ोटो लाइटबॉक्स",
+    "Verificar contatos entre peças": "भागों के संपर्क जाँचें",
+    "Verificação de contatos concluída.": "संपर्क जाँच पूरी।",
+    "Verificação de contatos inconclusiva.": "संपर्क जाँच अनिर्णीत।"
   },
   "de": {
     "Tipo de projeto": "Projekttyp",
@@ -1726,7 +1741,12 @@ const LITHO_LOCALES={
     "Painel STL HD: face selecionada. ZIP HD: todos os painéis planos; estrutura na malha gerada.": "HD-STL: gewähltes Panel. HD-ZIP: alle flachen Paneele, Struktur im erzeugten Netz.",
     "Arco ogival: STL na malha gerada; discretização polar limitada, não HD uniforme.": "Spitzbogen: STL im erzeugten Netz; begrenzte Polarabtastung, kein gleichmäßiges HD.",
     "ZIP HD: limite 3,8 GB; aumente o passo.": "HD-ZIP: 3,8 GB Grenze; Schritt erhöhen.",
-    "ZIP HD acima de 120 MB: ative gravação direta.": "HD-ZIP über 120 MB: direkt speichern aktivieren."
+    "ZIP HD acima de 120 MB: ative gravação direta.": "HD-ZIP über 120 MB: direkt speichern aktivieren.",
+    "Caixa de luz dupla": "Lichtbox für zwei Fotos",
+    "Caixa de luz quádrupla": "Lichtbox für vier Fotos",
+    "Verificar contatos entre peças": "Bauteilkontakte prüfen",
+    "Verificação de contatos concluída.": "Kontaktprüfung abgeschlossen.",
+    "Verificação de contatos inconclusiva.": "Kontaktprüfung nicht eindeutig."
   },
   "ru": {
     "Tipo de projeto": "Тип проекта",
@@ -2158,7 +2178,12 @@ const LITHO_LOCALES={
     "Painel STL HD: face selecionada. ZIP HD: todos os painéis planos; estrutura na malha gerada.": "HD STL: выбранная панель. HD ZIP: все плоские панели, конструкция в созданной сетке.",
     "Arco ogival: STL na malha gerada; discretização polar limitada, não HD uniforme.": "Стрельчатая арка: STL созданной сетки; ограниченная полярная дискретизация.",
     "ZIP HD: limite 3,8 GB; aumente o passo.": "HD ZIP: предел 3,8 ГБ; увеличьте шаг.",
-    "ZIP HD acima de 120 MB: ative gravação direta.": "HD ZIP свыше 120 МБ: включите запись на диск."
+    "ZIP HD acima de 120 MB: ative gravação direta.": "HD ZIP свыше 120 МБ: включите запись на диск.",
+    "Caixa de luz dupla": "Лайтбокс на два фото",
+    "Caixa de luz quádrupla": "Лайтбокс на четыре фото",
+    "Verificar contatos entre peças": "Проверить контакты деталей",
+    "Verificação de contatos concluída.": "Проверка контактов завершена.",
+    "Verificação de contatos inconclusiva.": "Проверка контактов не дала результата."
   },
   "fr": {
     "Tipo de projeto": "Type de projet",
@@ -2590,7 +2615,12 @@ const LITHO_LOCALES={
     "Painel STL HD: face selecionada. ZIP HD: todos os painéis planos; estrutura na malha gerada.": "STL HD : panneau choisi. ZIP HD : tous les panneaux plans ; structure au maillage généré.",
     "Arco ogival: STL na malha gerada; discretização polar limitada, não HD uniforme.": "Arc ogival : STL du maillage généré ; échantillonnage polaire limité, non HD uniforme.",
     "ZIP HD: limite 3,8 GB; aumente o passo.": "ZIP HD : limite 3,8 Go ; augmentez le pas.",
-    "ZIP HD acima de 120 MB: ative gravação direta.": "ZIP HD au-delà de 120 Mo : activer l’écriture directe."
+    "ZIP HD acima de 120 MB: ative gravação direta.": "ZIP HD au-delà de 120 Mo : activer l’écriture directe.",
+    "Caixa de luz dupla": "Caisson lumineux deux photos",
+    "Caixa de luz quádrupla": "Caisson lumineux quatre photos",
+    "Verificar contatos entre peças": "Vérifier les contacts des pièces",
+    "Verificação de contatos concluída.": "Vérification des contacts terminée.",
+    "Verificação de contatos inconclusiva.": "Vérification des contacts non concluante."
   },
   "es": {
     "Tipo de projeto": "Tipo de proyecto",
@@ -3022,6 +3052,11 @@ const LITHO_LOCALES={
     "Painel STL HD: face selecionada. ZIP HD: todos os painéis planos; estrutura na malha gerada.": "STL HD: panel elegido. ZIP HD: todos los paneles planos; estructura en malla generada.",
     "Arco ogival: STL na malha gerada; discretização polar limitada, não HD uniforme.": "Arco ojival: STL en malla generada; muestreo polar limitado, no HD uniforme.",
     "ZIP HD: limite 3,8 GB; aumente o passo.": "ZIP HD: límite 3,8 GB; aumente el paso.",
-    "ZIP HD acima de 120 MB: ative gravação direta.": "ZIP HD superior a 120 MB: active escritura directa."
+    "ZIP HD acima de 120 MB: ative gravação direta.": "ZIP HD superior a 120 MB: active escritura directa.",
+    "Caixa de luz dupla": "Caja de luz doble",
+    "Caixa de luz quádrupla": "Caja de luz cuádrupla",
+    "Verificar contatos entre peças": "Verificar contactos entre piezas",
+    "Verificação de contatos concluída.": "Verificación de contactos concluida.",
+    "Verificação de contatos inconclusiva.": "Verificación de contactos no concluyente."
   }
 };
