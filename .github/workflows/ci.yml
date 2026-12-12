@@ -19,6 +19,7 @@ jobs:
           LITHO_FULL_HD: '1'
       - run: node tests/filters.test.cjs
       - run: node tests/lighting.test.cjs
+      - run: node tests/curved-hd.test.cjs
       - run: node tests/fabrication.test.cjs
       - run: node tests/manual.test.cjs
       - run: node tests/locales.test.cjs
