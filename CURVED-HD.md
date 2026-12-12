@@ -1,0 +1,14 @@
+# LithoForge 2.8 — difusores HD e módulos de iluminação
+## Escopo
+19 famílias: 16 da versão 2.7, mais cúpula pendente decorativa, torre de piso decorativa e arandela decorativa de caixa traseira afunilada. As três são geometrias de protótipo, sem suporte estrutural de teto, parede ou piso. Não suspender nem fixar o protótipo impresso em parede; a estrutura comercial independente e sua fixação devem ser projetadas e verificadas por profissional. As duas famílias curvas adicionais aceitam fonte não definida ou componente comercial medido, sem soquete elétrico impresso.
+## HD curvo
+N = teto(2πRmax/passo horizontal), M = teto(altura/passo vertical), sujeitos aos mínimos de 48 e 12. Rmax é limite superior conservador do raio externo, incluindo espessura e amplitude ornamental. A amostragem axial não é a distância sobre a superfície inclinada. O passo circunferencial reportado é o arco no raio limite, não uma garantia sobre a distância tridimensional em relevos ornamentais.
+O gerador calcula duas superfícies radiais e fecha as extremidades com anéis; usa duas fileiras de vértices por iteração, sem armazenar toda a lista de triângulos. A imagem filtrada é mantida em memória. O total é 4N(M+1) faces e 84+50×faces bytes em STL binário. O Worker transmite blocos com confirmação de escrita e valida áreas de faces e contagem. O limite é 8 milhões de amostras ou 1,6 GB por difusor. A configuração 0,04 mm não é viável para todos os diâmetros/alturas.
+Exemplo calculado: cilindro nominal 100×100 mm, perfil minimalista sem relevo, moldura de 4 mm, passo circunferencial 0,10 mm e axial 0,08 mm: 16.978.572 triângulos, 848.928.684 bytes. É uma previsão de tamanho, não um arquivo desse porte já produzido. A resolução de impressão é independente da discretização geométrica.
+## Uso
+1. Selecione uma família curva, dimensões, fonte comercial e foto panorâmica.
+2. Defina os passos horizontal e vertical. Gere a prévia e confira a estimativa.
+3. Difusor STL HD exporta somente a peça fotográfica, com filtros. ZIP HD — kit completo inclui difusor e duas peças estruturais na discretização gerada, além da documentação nominal. Para kits planos, mantém a geração HD sequencial dos painéis.
+4. Para STL acima de 450 MB ou ZIP acima de 120 MB, habilite gravação direta em navegador compatível. O ZIP32 tem teto planejado de 3,8 GB. Confira os arquivos no fatiador.
+## Validação e limites
+Testes em todas as nove famílias curvas com reconstrução de índices a partir das coordenadas float32, auditoria de arestas, orientação e volumes positivos, tamanho binário, contagem e limites de planejamento. A integração em Chromium executa exportação STL curva e ZIP de exemplo. Não constitui validação de exportações acima de 1 GB, impressão, encaixe, temperatura ou segurança estrutural/elétrica. Travamento positivo, alívio de tração, dissipação térmica dimensionada, suportes estruturais e ensaios físicos continuam pendentes.
