@@ -1,3 +1,7 @@
+# LithoForge 2.6 — Lighting preview (experimental)
+
+[Lighting design specification](LIGHTING-DESIGN.md). Adds five modular polygonal lamp families, sixteen decorative radial profiles, recessed rectangular frames and configurable mechanical LED mounts inside the existing workspace. Kit ZIP includes BOM and measured dimensions. No electrical certification, thermal validation, final retention or cable strain relief. Full professional family expansion, wall/pendant mounting and complete HD kits remain pending. See specification for references, scope and verification criteria.
+
 # LithoForge Studio 2.5 — multilingual edition
 
 [Application](https://adlerazevedo.github.io/lithoforge-studio/) · [Support](support.html)
