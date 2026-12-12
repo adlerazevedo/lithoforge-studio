@@ -1,4 +1,6 @@
 # LithoForge 2.7 — fabricação experimental
+
+Atualização 2.8: consulte [CURVED-HD.md](CURVED-HD.md) para os difusores HD e três novos módulos decorativos. As limitações de estrutura, temperatura e instalação continuam aplicáveis.
 ## Novas funções
 - Caixas de luz dupla (2×1) e quádrupla (2×2): moldura com assentos individuais, painel por foto, caixa posterior. Largura/altura são o envelope nominal das fotos mais divisórias; o contorno exterior inclui paredes e folgas. A família usa divisórias retangulares, sem ornamentação radial.
 - Painel ogival: mesmo contorno pentagonal da moldura ogival com distância de borda calculada. Amostragem polar limitada (não equivale ao HD uniforme); selecione o mesmo W/H, confirme espessura e folga no acessório moldura com rebaixo.
