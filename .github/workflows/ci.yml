@@ -11,6 +11,7 @@ jobs:
         with:
           node-version: '22'
       - run: node --check locale-en.js && node --check locale-global.js && node --check manual-global-data.js && node --check manual-global.js && node --check i18n.js && node --check welcome.js && node --check support.js && node --check pix-config.js && node --check filters.js && node --check curved-engine.js && node --check fabrication.js && node --check styles-pro-sculpture.js && node --check styles-pro-engine.js && node --check lighting-engine.js && node --check unified.js && node --check k1-engine.js && node --check k1-studio.js && node --check hd-engine.js && node --check engine-v2.js && node --check studio-v2.js && node --check sw.js
+      - run: node --check view-appearance.js && node tests/view-appearance.test.cjs
       - run: node tests/engine.test.cjs
 
       - run: node tests/hd.test.cjs
