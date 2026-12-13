@@ -453,7 +453,14 @@ const LITHO_LOCALES={
     "Ornamental": "繁饰",
     "Largura nominal da nervura (mm)": "标称肋宽 (mm)",
     "Semente ornamental": "装饰随机种子",
-    "Placa ornamental em relevo": "浮雕装饰板"
+    "Placa ornamental em relevo": "浮雕装饰板",
+    "Estilo secundário": "次要风格",
+    "Sem combinação": "不组合",
+    "Região secundária": "次要区域",
+    "Faixa superior": "上部带",
+    "Faixa inferior": "下部带",
+    "Centro": "中心",
+    "Perímetro": "周边"
   },
   "ja": {
     "Tipo de projeto": "プロジェクトの種類",
@@ -908,7 +915,14 @@ const LITHO_LOCALES={
     "Ornamental": "華麗",
     "Largura nominal da nervura (mm)": "公称リブ幅 (mm)",
     "Semente ornamental": "装飾シード",
-    "Placa ornamental em relevo": "レリーフ装飾板"
+    "Placa ornamental em relevo": "レリーフ装飾板",
+    "Estilo secundário": "副スタイル",
+    "Sem combinação": "組み合わせなし",
+    "Região secundária": "副領域",
+    "Faixa superior": "上部帯",
+    "Faixa inferior": "下部帯",
+    "Centro": "中央",
+    "Perímetro": "周囲"
   },
   "hi": {
     "Tipo de projeto": "प्रोजेक्ट प्रकार",
@@ -1363,7 +1377,14 @@ const LITHO_LOCALES={
     "Ornamental": "अलंकृत",
     "Largura nominal da nervura (mm)": "नाममात्र रिब चौड़ाई (mm)",
     "Semente ornamental": "अलंकरण सीड",
-    "Placa ornamental em relevo": "उभरी सजावटी पट्टिका"
+    "Placa ornamental em relevo": "उभरी सजावटी पट्टिका",
+    "Estilo secundário": "द्वितीयक शैली",
+    "Sem combinação": "कोई संयोजन नहीं",
+    "Região secundária": "द्वितीयक क्षेत्र",
+    "Faixa superior": "ऊपरी पट्टी",
+    "Faixa inferior": "निचली पट्टी",
+    "Centro": "केंद्र",
+    "Perímetro": "परिधि"
   },
   "de": {
     "Tipo de projeto": "Projekttyp",
@@ -1818,7 +1839,14 @@ const LITHO_LOCALES={
     "Ornamental": "Ornamentiert",
     "Largura nominal da nervura (mm)": "Nennrippenbreite (mm)",
     "Semente ornamental": "Ornament-Seed",
-    "Placa ornamental em relevo": "Ornament-Reliefplatte"
+    "Placa ornamental em relevo": "Ornament-Reliefplatte",
+    "Estilo secundário": "Sekundärstil",
+    "Sem combinação": "Keine Kombination",
+    "Região secundária": "Sekundärbereich",
+    "Faixa superior": "Oberes Band",
+    "Faixa inferior": "Unteres Band",
+    "Centro": "Mitte",
+    "Perímetro": "Umfang"
   },
   "ru": {
     "Tipo de projeto": "Тип проекта",
@@ -2273,7 +2301,14 @@ const LITHO_LOCALES={
     "Ornamental": "Богатая",
     "Largura nominal da nervura (mm)": "Номинальная ширина ребра (мм)",
     "Semente ornamental": "Зерно орнамента",
-    "Placa ornamental em relevo": "Рельефная декоративная панель"
+    "Placa ornamental em relevo": "Рельефная декоративная панель",
+    "Estilo secundário": "Вторичный стиль",
+    "Sem combinação": "Без сочетания",
+    "Região secundária": "Вторичная область",
+    "Faixa superior": "Верхняя полоса",
+    "Faixa inferior": "Нижняя полоса",
+    "Centro": "Центр",
+    "Perímetro": "Периметр"
   },
   "fr": {
     "Tipo de projeto": "Type de projet",
@@ -2728,7 +2763,14 @@ const LITHO_LOCALES={
     "Ornamental": "Ornementée",
     "Largura nominal da nervura (mm)": "Largeur nominale de nervure (mm)",
     "Semente ornamental": "Graine ornementale",
-    "Placa ornamental em relevo": "Plaque ornementale en relief"
+    "Placa ornamental em relevo": "Plaque ornementale en relief",
+    "Estilo secundário": "Style secondaire",
+    "Sem combinação": "Sans combinaison",
+    "Região secundária": "Zone secondaire",
+    "Faixa superior": "Bande supérieure",
+    "Faixa inferior": "Bande inférieure",
+    "Centro": "Centre",
+    "Perímetro": "Périmètre"
   },
   "es": {
     "Tipo de projeto": "Tipo de proyecto",
@@ -3183,6 +3225,13 @@ const LITHO_LOCALES={
     "Ornamental": "Ornamental",
     "Largura nominal da nervura (mm)": "Ancho nominal de nervadura (mm)",
     "Semente ornamental": "Semilla ornamental",
-    "Placa ornamental em relevo": "Placa ornamental en relieve"
+    "Placa ornamental em relevo": "Placa ornamental en relieve",
+    "Estilo secundário": "Estilo secundario",
+    "Sem combinação": "Sin combinación",
+    "Região secundária": "Región secundaria",
+    "Faixa superior": "Banda superior",
+    "Faixa inferior": "Banda inferior",
+    "Centro": "Centro",
+    "Perímetro": "Perímetro"
   }
 };
