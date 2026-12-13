@@ -1,0 +1,35 @@
+name: Styles Pro P2 qualification
+on:
+  push:
+    branches: [styles-pro-2.9-spec]
+    paths:
+      - 'styles-pro*.js'
+      - 'lighting-engine.js'
+      - 'engine-v2.js'
+      - 'fabrication.js'
+      - 'tests/styles-pro-matrix.test.cjs'
+      - '.github/workflows/styles-pro-matrix.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  qualification:
+    strategy:
+      fail-fast: false
+      matrix:
+        scope: [composition, family, contour]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check tests/styles-pro-matrix.test.cjs
+      - run: node --max-old-space-size=4096 tests/styles-pro-matrix.test.cjs ${{ matrix.scope }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: styles-pro-p2-${{ matrix.scope }}
+          path: matrix-results/${{ matrix.scope }}.json
+          if-no-files-found: warn
