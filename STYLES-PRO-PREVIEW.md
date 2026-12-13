@@ -1,4 +1,11 @@
-# Styles Pro 2.9 — prévia experimental, revisão 2
+# Styles Pro 2.9 — prévia experimental, revisão 3
+
+Biblioteca de ornamentos volumétricos independentes: 112 entradas correspondem nominalmente à matriz de requisitos, com 70 assinaturas geométricas distintas na referência de 40 × 50 mm. São 81 relevos escultóricos, oito lofts e 23 varreduras. Há reutilização de formas e aproximações estilizadas, não equivalência integral com os 112 motivos arquitetônicos especificados. Os nomes do catálogo são em português; novos controles foram traduzidos nos nove idiomas. O usuário pode selecionar o motivo por estilo e exportar STL, OBJ, 3MF ou ZIP pelo fluxo de acessórios. O catálogo 3D calcula projeções das malhas sob demanda e disponibiliza o STL de referência de cada entrada. A altura pedida não garante altura final da varredura, cujo raio é limitado pela escala. A base dos relevos é plana; varreduras são protótipos separados, com orientação e suportes a validar no fatiador. Não há união automática dos ornamentos às luminárias ou fixação mecânica projetada.
+
+Validação: 336 auditorias de malhas volumétricas (112 × três escalas 25 × 30, 40 × 50, 80 × 100 mm) e 56 auditorias adicionais das treliças (28 × duas escalas 40 × 50 e 100 × 130 mm). Somadas às 288 da revisão anterior, a suíte Styles Pro contém 680 auditorias topológicas em casos especificados. Ver arquivo styles-pro/sculpture-validation.json. O teste de navegador foi ampliado, mas a aprovação depende da execução da revisão exata. Não foram concluídos testes de autointerseção abrangentes, fatiamento, impressão física ou avaliação independente de fidelidade artística. A matriz completa de 1.260 composições e o catálogo de 420 vistas não foram concluídos.
+
+## Revisão 2 (histórico)
+
 
 ## Novidades da revisão
 - Os 28 estilos atuam também no difusor curvo fotográfico, com deslocamento radial comum às duas superfícies. Preserva a diferença radial entre elas e as zonas de encaixe; não garante transmissão óptica idêntica, pois a inclinação local muda. Usa a mesma função de amostragem na prévia e STL HD; a tesselação da prévia permanece limitada.
