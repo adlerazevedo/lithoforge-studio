@@ -452,5 +452,12 @@ const LITHO_EN={
   "Ornamental": "Ornate",
   "Largura nominal da nervura (mm)": "Nominal rib width (mm)",
   "Semente ornamental": "Ornament seed",
-  "Placa ornamental em relevo": "Relief ornament plaque"
+  "Placa ornamental em relevo": "Relief ornament plaque",
+  "Estilo secundário": "Secondary style",
+  "Sem combinação": "No combination",
+  "Região secundária": "Secondary region",
+  "Faixa superior": "Upper band",
+  "Faixa inferior": "Lower band",
+  "Centro": "Center",
+  "Perímetro": "Perimeter"
 };
