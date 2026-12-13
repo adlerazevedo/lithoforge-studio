@@ -1,0 +1,1034 @@
+{
+  "status": "experimental",
+  "sculptureAudits": 336,
+  "additionalScreenAudits": 56,
+  "distinctReferenceGeometries": 70,
+  "scales": [
+    [
+      25,
+      30,
+      4
+    ],
+    [
+      40,
+      50,
+      6
+    ],
+    [
+      80,
+      100,
+      12
+    ]
+  ],
+  "scope": "topology only; shared forms; no physical or complete self-intersection validation",
+  "referenceResults": [
+    {
+      "id": "minimal-1",
+      "style": "minimal",
+      "name": "filete",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 9389.138263807263,
+      "signature": 3889233813
+    },
+    {
+      "id": "minimal-2",
+      "style": "minimal",
+      "name": "chanfro",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 7241.882324218703,
+      "signature": 2896542753
+    },
+    {
+      "id": "minimal-3",
+      "style": "minimal",
+      "name": "moldura flutuante",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5875.608353478629,
+      "signature": 2050136276
+    },
+    {
+      "id": "nordic-1",
+      "style": "nordic",
+      "name": "ripas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3941.0778825836537,
+      "signature": 3178305861
+    },
+    {
+      "id": "nordic-2",
+      "style": "nordic",
+      "name": "raios suaves",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 10945.602031104274,
+      "signature": 2015025657
+    },
+    {
+      "id": "nordic-3",
+      "style": "nordic",
+      "name": "pé cônico decorativo",
+      "method": "section loft",
+      "faces": 6336,
+      "volume": 4897.386316753156,
+      "signature": 3594197881
+    },
+    {
+      "id": "japandi-1",
+      "style": "japandi",
+      "name": "shoji",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3660.844599073664,
+      "signature": 1667885173
+    },
+    {
+      "id": "japandi-2",
+      "style": "japandi",
+      "name": "montantes",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3532.23976982959,
+      "signature": 961940985
+    },
+    {
+      "id": "japandi-3",
+      "style": "japandi",
+      "name": "travessas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3532.2397698296013,
+      "signature": 426408477
+    },
+    {
+      "id": "japandi-4",
+      "style": "japandi",
+      "name": "juntas de sombra",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5875.608353478629,
+      "signature": 2050136276
+    },
+    {
+      "id": "industrial-1",
+      "style": "industrial",
+      "name": "flanges",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 6064.129476172354,
+      "signature": 2120143377
+    },
+    {
+      "id": "industrial-2",
+      "style": "industrial",
+      "name": "rebites simulados",
+      "method": "section loft",
+      "faces": 6336,
+      "volume": 6276.9189938980235,
+      "signature": 2563666329
+    },
+    {
+      "id": "industrial-3",
+      "style": "industrial",
+      "name": "nervuras",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 6195.9187401854315,
+      "signature": 3742797689
+    },
+    {
+      "id": "industrial-4",
+      "style": "industrial",
+      "name": "chapas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3049.6582031249986,
+      "signature": 2082710757
+    },
+    {
+      "id": "deco-1",
+      "style": "deco",
+      "name": "leques",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 7272.210307251716,
+      "signature": 1229043053
+    },
+    {
+      "id": "deco-2",
+      "style": "deco",
+      "name": "chevrons",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3965.7736217323995,
+      "signature": 1551664953
+    },
+    {
+      "id": "deco-3",
+      "style": "deco",
+      "name": "raios solares",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 7272.210307251705,
+      "signature": 908972989
+    },
+    {
+      "id": "deco-4",
+      "style": "deco",
+      "name": "degraus",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4394.921875000009,
+      "signature": 137476389
+    },
+    {
+      "id": "gothic-1",
+      "style": "gothic",
+      "name": "lancetas",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 102.47410201147522,
+      "signature": 2754962257
+    },
+    {
+      "id": "gothic-2",
+      "style": "gothic",
+      "name": "arcos ogivais",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 103.35098883213163,
+      "signature": 422505091
+    },
+    {
+      "id": "gothic-3",
+      "style": "gothic",
+      "name": "trifólios",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5635.2418210108335,
+      "signature": 519782485
+    },
+    {
+      "id": "gothic-4",
+      "style": "gothic",
+      "name": "quadrifólios",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5633.74934359801,
+      "signature": 4086006673
+    },
+    {
+      "id": "gothic-5",
+      "style": "gothic",
+      "name": "rosáceas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4151.402372986506,
+      "signature": 1585484845
+    },
+    {
+      "id": "gothic-6",
+      "style": "gothic",
+      "name": "pináculos decorativos",
+      "method": "section loft",
+      "faces": 6336,
+      "volume": 2172.800000000001,
+      "signature": 1759655447
+    },
+    {
+      "id": "baroque-1",
+      "style": "baroque",
+      "name": "volutas",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 101.76055994941841,
+      "signature": 2132763314
+    },
+    {
+      "id": "baroque-2",
+      "style": "baroque",
+      "name": "folhas de acanto",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5302.664834269613,
+      "signature": 1048474909
+    },
+    {
+      "id": "baroque-3",
+      "style": "baroque",
+      "name": "cartelas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4218.474397942922,
+      "signature": 1738626896
+    },
+    {
+      "id": "baroque-4",
+      "style": "baroque",
+      "name": "molduras convexas",
+      "method": "section loft",
+      "faces": 6336,
+      "volume": 7554.155137047881,
+      "signature": 4112646437
+    },
+    {
+      "id": "rococo-1",
+      "style": "rococo",
+      "name": "conchas rocaille",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 7272.210307251724,
+      "signature": 3461158237
+    },
+    {
+      "id": "rococo-2",
+      "style": "rococo",
+      "name": "curvas C/S",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 123.48026345037137,
+      "signature": 2736744199
+    },
+    {
+      "id": "rococo-3",
+      "style": "rococo",
+      "name": "flores",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4157.909646553339,
+      "signature": 359608877
+    },
+    {
+      "id": "rococo-4",
+      "style": "rococo",
+      "name": "cartelas assimétricas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4219.591944601761,
+      "signature": 258760668
+    },
+    {
+      "id": "nouveau-1",
+      "style": "nouveau",
+      "name": "linhas em chicote",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 74.98184791166412,
+      "signature": 3968143109
+    },
+    {
+      "id": "nouveau-2",
+      "style": "nouveau",
+      "name": "caules",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 55.7248457059216,
+      "signature": 3823371627
+    },
+    {
+      "id": "nouveau-3",
+      "style": "nouveau",
+      "name": "folhas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4536.660746431659,
+      "signature": 325393985
+    },
+    {
+      "id": "nouveau-4",
+      "style": "nouveau",
+      "name": "pétalas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4692.15956686509,
+      "signature": 3252259637
+    },
+    {
+      "id": "nouveau-5",
+      "style": "nouveau",
+      "name": "nervuras",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 55.7248457059216,
+      "signature": 3823371627
+    },
+    {
+      "id": "modern-1",
+      "style": "modern",
+      "name": "planos deslocados",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4099.316406249999,
+      "signature": 2011587090
+    },
+    {
+      "id": "modern-2",
+      "style": "modern",
+      "name": "faixas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3532.3513195499313,
+      "signature": 218222121
+    },
+    {
+      "id": "modern-3",
+      "style": "modern",
+      "name": "recortes",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3743.200327109762,
+      "signature": 323461720
+    },
+    {
+      "id": "modern-4",
+      "style": "modern",
+      "name": "junta de sombra",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5875.608353478629,
+      "signature": 2050136276
+    },
+    {
+      "id": "organic-1",
+      "style": "organic",
+      "name": "células Voronoi",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 6493.9219364831815,
+      "signature": 3384981131
+    },
+    {
+      "id": "organic-2",
+      "style": "organic",
+      "name": "nervuras",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 6195.9187401854315,
+      "signature": 3742797689
+    },
+    {
+      "id": "organic-3",
+      "style": "organic",
+      "name": "ramificações",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 55.7248457059216,
+      "signature": 3823371627
+    },
+    {
+      "id": "organic-4",
+      "style": "organic",
+      "name": "ondas biomórficas",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 55.7248457059216,
+      "signature": 3823371627
+    },
+    {
+      "id": "geometric-1",
+      "style": "geometric",
+      "name": "triângulos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3246.9609682416035,
+      "signature": 3766038933
+    },
+    {
+      "id": "geometric-2",
+      "style": "geometric",
+      "name": "losangos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4999.023437500027,
+      "signature": 2840103491
+    },
+    {
+      "id": "geometric-3",
+      "style": "geometric",
+      "name": "hexágonos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 6493.9219364831815,
+      "signature": 3384981131
+    },
+    {
+      "id": "geometric-4",
+      "style": "geometric",
+      "name": "octógonos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 7069.68674393351,
+      "signature": 3602982085
+    },
+    {
+      "id": "brutalist-1",
+      "style": "brutalist",
+      "name": "blocos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 7618.988037109345,
+      "signature": 2600901237
+    },
+    {
+      "id": "brutalist-2",
+      "style": "brutalist",
+      "name": "reentrâncias",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5875.608353478629,
+      "signature": 2050136276
+    },
+    {
+      "id": "brutalist-3",
+      "style": "brutalist",
+      "name": "nervuras espessas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 6598.454384408466,
+      "signature": 1260899933
+    },
+    {
+      "id": "brutalist-4",
+      "style": "brutalist",
+      "name": "ressaltos",
+      "method": "section loft",
+      "faces": 6336,
+      "volume": 8438.004263487894,
+      "signature": 4263118557
+    },
+    {
+      "id": "futuristic-1",
+      "style": "futuristic",
+      "name": "aletas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5669.033468548826,
+      "signature": 1011654825
+    },
+    {
+      "id": "futuristic-2",
+      "style": "futuristic",
+      "name": "hélices",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 79.6829670131071,
+      "signature": 2212016205
+    },
+    {
+      "id": "futuristic-3",
+      "style": "futuristic",
+      "name": "anéis aerodinâmicos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5982.639328797078,
+      "signature": 2206288361
+    },
+    {
+      "id": "futuristic-4",
+      "style": "futuristic",
+      "name": "faixas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3532.3513195499313,
+      "signature": 218222121
+    },
+    {
+      "id": "mediterranean-1",
+      "style": "mediterranean",
+      "name": "arcos plenos",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 100.53268107808282,
+      "signature": 928684377
+    },
+    {
+      "id": "mediterranean-2",
+      "style": "mediterranean",
+      "name": "rosetas cerâmicas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4156.055656701253,
+      "signature": 216222781
+    },
+    {
+      "id": "mediterranean-3",
+      "style": "mediterranean",
+      "name": "friso ondulado",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 55.7248457059216,
+      "signature": 3823371627
+    },
+    {
+      "id": "victorian-1",
+      "style": "victorian",
+      "name": "rosetas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4156.055656701253,
+      "signature": 216222781
+    },
+    {
+      "id": "victorian-2",
+      "style": "victorian",
+      "name": "dentículos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3466.3888390418656,
+      "signature": 2476173649
+    },
+    {
+      "id": "victorian-3",
+      "style": "victorian",
+      "name": "contas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 9389.138263807263,
+      "signature": 3889233813
+    },
+    {
+      "id": "victorian-4",
+      "style": "victorian",
+      "name": "frisos florais",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4153.883464959479,
+      "signature": 15363641
+    },
+    {
+      "id": "victorian-5",
+      "style": "victorian",
+      "name": "colunetas",
+      "method": "section loft",
+      "faces": 6336,
+      "volume": 6410.650427443593,
+      "signature": 2302098805
+    },
+    {
+      "id": "moorish-1",
+      "style": "moorish",
+      "name": "girih",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5978.567518291188,
+      "signature": 3991966825
+    },
+    {
+      "id": "moorish-2",
+      "style": "moorish",
+      "name": "estrelas de 8/10 pontas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5221.754078610919,
+      "signature": 2328809763
+    },
+    {
+      "id": "moorish-3",
+      "style": "moorish",
+      "name": "arco de ferradura",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 146.50245471597495,
+      "signature": 1312758509
+    },
+    {
+      "id": "moorish-4",
+      "style": "moorish",
+      "name": "entrelaçados",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 55.7248457059216,
+      "signature": 3823371627
+    },
+    {
+      "id": "moroccan-1",
+      "style": "moroccan",
+      "name": "rosetas zellige",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4886.548586760732,
+      "signature": 3201378063
+    },
+    {
+      "id": "moroccan-2",
+      "style": "moroccan",
+      "name": "losangos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4999.023437500027,
+      "signature": 2840103491
+    },
+    {
+      "id": "moroccan-3",
+      "style": "moroccan",
+      "name": "estrelas de oito pontas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5232.245597820085,
+      "signature": 4240345117
+    },
+    {
+      "id": "moroccan-4",
+      "style": "moroccan",
+      "name": "arcos lobados",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5631.841423684593,
+      "signature": 1836361445
+    },
+    {
+      "id": "steampunk-1",
+      "style": "steampunk",
+      "name": "engrenagens decorativas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5607.753665973162,
+      "signature": 386047109
+    },
+    {
+      "id": "steampunk-2",
+      "style": "steampunk",
+      "name": "rebites",
+      "method": "section loft",
+      "faces": 6336,
+      "volume": 6276.9189938980235,
+      "signature": 2563666329
+    },
+    {
+      "id": "steampunk-3",
+      "style": "steampunk",
+      "name": "flanges",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 6064.129476172354,
+      "signature": 2120143377
+    },
+    {
+      "id": "steampunk-4",
+      "style": "steampunk",
+      "name": "tubulações falsas",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 55.7248457059216,
+      "signature": 3823371627
+    },
+    {
+      "id": "rustic-1",
+      "style": "rustic",
+      "name": "veios",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 6195.9187401854315,
+      "signature": 3742797689
+    },
+    {
+      "id": "rustic-2",
+      "style": "rustic",
+      "name": "ripas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3941.0778825836537,
+      "signature": 3178305861
+    },
+    {
+      "id": "rustic-3",
+      "style": "rustic",
+      "name": "chanfros manuais",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 7241.882324218703,
+      "signature": 2896542753
+    },
+    {
+      "id": "rustic-4",
+      "style": "rustic",
+      "name": "entalhes largos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3743.200327109762,
+      "signature": 323461720
+    },
+    {
+      "id": "boho-1",
+      "style": "boho",
+      "name": "losangos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4999.023437500027,
+      "signature": 2840103491
+    },
+    {
+      "id": "boho-2",
+      "style": "boho",
+      "name": "tramas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 6196.493734588942,
+      "signature": 718829789
+    },
+    {
+      "id": "boho-3",
+      "style": "boho",
+      "name": "franjas estilizadas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 6195.9187401854315,
+      "signature": 3742797689
+    },
+    {
+      "id": "boho-4",
+      "style": "boho",
+      "name": "mandalas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4138.620339019685,
+      "signature": 4199419461
+    },
+    {
+      "id": "retro-1",
+      "style": "retro",
+      "name": "cápsulas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 7495.792789777109,
+      "signature": 1877661715
+    },
+    {
+      "id": "retro-2",
+      "style": "retro",
+      "name": "arcos arredondados",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 100.53268107808282,
+      "signature": 928684377
+    },
+    {
+      "id": "retro-3",
+      "style": "retro",
+      "name": "faixas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3532.3513195499313,
+      "signature": 218222121
+    },
+    {
+      "id": "retro-4",
+      "style": "retro",
+      "name": "círculos concêntricos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5982.639328797078,
+      "signature": 2206288361
+    },
+    {
+      "id": "bauhaus-1",
+      "style": "bauhaus",
+      "name": "círculos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 7846.842621775796,
+      "signature": 1004357309
+    },
+    {
+      "id": "bauhaus-2",
+      "style": "bauhaus",
+      "name": "quadrados",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4999.023437500029,
+      "signature": 4119201897
+    },
+    {
+      "id": "bauhaus-3",
+      "style": "bauhaus",
+      "name": "triângulos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3246.9609682416035,
+      "signature": 3766038933
+    },
+    {
+      "id": "bauhaus-4",
+      "style": "bauhaus",
+      "name": "cilindros",
+      "method": "section loft",
+      "faces": 6336,
+      "volume": 6410.650427443593,
+      "signature": 2302098805
+    },
+    {
+      "id": "cyberpunk-1",
+      "style": "cyberpunk",
+      "name": "trilhas",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 66.96988774577841,
+      "signature": 3768579989
+    },
+    {
+      "id": "cyberpunk-2",
+      "style": "cyberpunk",
+      "name": "chanfrados",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 7241.882324218703,
+      "signature": 2896542753
+    },
+    {
+      "id": "cyberpunk-3",
+      "style": "cyberpunk",
+      "name": "placas segmentadas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4099.316406249999,
+      "signature": 2011587090
+    },
+    {
+      "id": "cyberpunk-4",
+      "style": "cyberpunk",
+      "name": "linhas técnicas",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 66.96988774577841,
+      "signature": 3768579989
+    },
+    {
+      "id": "coastal-1",
+      "style": "coastal",
+      "name": "ondas",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 55.7248457059216,
+      "signature": 3823371627
+    },
+    {
+      "id": "coastal-2",
+      "style": "coastal",
+      "name": "conchas estilizadas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 7272.210307251724,
+      "signature": 3461158237
+    },
+    {
+      "id": "coastal-3",
+      "style": "coastal",
+      "name": "cordas em relevo",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 79.68866753798726,
+      "signature": 175580949
+    },
+    {
+      "id": "classical-1",
+      "style": "classical",
+      "name": "caneluras",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 6195.9187401854315,
+      "signature": 3742797689
+    },
+    {
+      "id": "classical-2",
+      "style": "classical",
+      "name": "dentículos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3466.3888390418656,
+      "signature": 2476173649
+    },
+    {
+      "id": "classical-3",
+      "style": "classical",
+      "name": "meandros",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 66.96988774577841,
+      "signature": 3768579989
+    },
+    {
+      "id": "classical-4",
+      "style": "classical",
+      "name": "cornijas",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4394.921875000009,
+      "signature": 137476389
+    },
+    {
+      "id": "classical-5",
+      "style": "classical",
+      "name": "medalhões",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 5982.639328797078,
+      "signature": 2206288361
+    },
+    {
+      "id": "wabi-1",
+      "style": "wabi",
+      "name": "ondulações suaves",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 47.50117445250499,
+      "signature": 3790352571
+    },
+    {
+      "id": "wabi-2",
+      "style": "wabi",
+      "name": "entalhes discretos",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3743.200327109762,
+      "signature": 323461720
+    },
+    {
+      "id": "wabi-3",
+      "style": "wabi",
+      "name": "irregularidade controlada",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4620.573432071611,
+      "signature": 1368288768
+    },
+    {
+      "id": "abstract-1",
+      "style": "abstract",
+      "name": "curvas livres",
+      "method": "elliptic sweep",
+      "faces": 7232,
+      "volume": 74.98184791166412,
+      "signature": 3968143109
+    },
+    {
+      "id": "abstract-2",
+      "style": "abstract",
+      "name": "planos intersectados visualmente",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 4099.316406249999,
+      "signature": 2011587090
+    },
+    {
+      "id": "abstract-3",
+      "style": "abstract",
+      "name": "elipses",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 6434.594896157142,
+      "signature": 2310402807
+    },
+    {
+      "id": "abstract-4",
+      "style": "abstract",
+      "name": "recortes",
+      "method": "sculpted relief",
+      "faces": 12288,
+      "volume": 3743.200327109762,
+      "signature": 323461720
+    }
+  ]
+}
