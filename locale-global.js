@@ -443,7 +443,17 @@ const LITHO_LOCALES={
     "ZIP HD — kit completo": "HD ZIP — 完整套件",
     "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "HD STL：曲面扩散罩。HD ZIP：高清扩散罩及生成网格结构。",
     "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "HD 扩散罩：800 万采样点或 1.6 GB 上限。增大间距。",
-    "Difusor decorativo: use luminária comercial independente.": "装饰扩散罩：使用独立商用灯具。"
+    "Difusor decorativo: use luminária comercial independente.": "装饰扩散罩：使用独立商用灯具。",
+    "Motor ornamental": "装饰引擎",
+    "Clássico 2.8": "经典 2.8",
+    "Styles Pro experimental": "实验性 Styles Pro",
+    "Composição ornamental": "装饰构图",
+    "Discreta": "简约",
+    "Característica": "典型",
+    "Ornamental": "繁饰",
+    "Largura nominal da nervura (mm)": "标称肋宽 (mm)",
+    "Semente ornamental": "装饰随机种子",
+    "Placa ornamental em relevo": "浮雕装饰板"
   },
   "ja": {
     "Tipo de projeto": "プロジェクトの種類",
@@ -888,7 +898,17 @@ const LITHO_LOCALES={
     "ZIP HD — kit completo": "HD ZIP — 全キット",
     "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "HD STL：曲面シェード。HD ZIP：HDシェードと生成メッシュの構造。",
     "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "HDシェード：800万サンプルまたは1.6 GB上限。間隔を増やしてください。",
-    "Difusor decorativo: use luminária comercial independente.": "装飾シェード：独立した市販照明器具を使用。"
+    "Difusor decorativo: use luminária comercial independente.": "装飾シェード：独立した市販照明器具を使用。",
+    "Motor ornamental": "装飾エンジン",
+    "Clássico 2.8": "従来版 2.8",
+    "Styles Pro experimental": "実験版 Styles Pro",
+    "Composição ornamental": "装飾構成",
+    "Discreta": "控えめ",
+    "Característica": "特徴的",
+    "Ornamental": "華麗",
+    "Largura nominal da nervura (mm)": "公称リブ幅 (mm)",
+    "Semente ornamental": "装飾シード",
+    "Placa ornamental em relevo": "レリーフ装飾板"
   },
   "hi": {
     "Tipo de projeto": "प्रोजेक्ट प्रकार",
@@ -1333,7 +1353,17 @@ const LITHO_LOCALES={
     "ZIP HD — kit completo": "HD ZIP — पूरा किट",
     "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "HD STL: वक्र डिफ्यूज़र। HD ZIP: HD डिफ्यूज़र और निर्मित मेश संरचना।",
     "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "HD डिफ्यूज़र: 80 लाख नमूने या 1.6 GB सीमा। अंतर बढ़ाएँ।",
-    "Difusor decorativo: use luminária comercial independente.": "सजावटी डिफ्यूज़र: स्वतंत्र व्यावसायिक लैंप उपयोग करें।"
+    "Difusor decorativo: use luminária comercial independente.": "सजावटी डिफ्यूज़र: स्वतंत्र व्यावसायिक लैंप उपयोग करें।",
+    "Motor ornamental": "अलंकरण इंजन",
+    "Clássico 2.8": "क्लासिक 2.8",
+    "Styles Pro experimental": "प्रयोगात्मक Styles Pro",
+    "Composição ornamental": "अलंकरण संरचना",
+    "Discreta": "सूक्ष्म",
+    "Característica": "विशिष्ट",
+    "Ornamental": "अलंकृत",
+    "Largura nominal da nervura (mm)": "नाममात्र रिब चौड़ाई (mm)",
+    "Semente ornamental": "अलंकरण सीड",
+    "Placa ornamental em relevo": "उभरी सजावटी पट्टिका"
   },
   "de": {
     "Tipo de projeto": "Projekttyp",
@@ -1778,7 +1808,17 @@ const LITHO_LOCALES={
     "ZIP HD — kit completo": "HD-ZIP — kompletter Satz",
     "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "HD-STL: gekrümmter Diffusor. HD-ZIP: HD-Diffusor und Struktur im erzeugten Netz.",
     "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "HD-Diffusor: 8 Mio. Abtastpunkte oder 1,6 GB Grenze. Schritt erhöhen.",
-    "Difusor decorativo: use luminária comercial independente.": "Dekorativer Diffusor: unabhängige handelsübliche Leuchte verwenden."
+    "Difusor decorativo: use luminária comercial independente.": "Dekorativer Diffusor: unabhängige handelsübliche Leuchte verwenden.",
+    "Motor ornamental": "Ornament-Engine",
+    "Clássico 2.8": "Klassisch 2.8",
+    "Styles Pro experimental": "Styles Pro experimentell",
+    "Composição ornamental": "Ornamentkomposition",
+    "Discreta": "Dezent",
+    "Característica": "Charakteristisch",
+    "Ornamental": "Ornamentiert",
+    "Largura nominal da nervura (mm)": "Nennrippenbreite (mm)",
+    "Semente ornamental": "Ornament-Seed",
+    "Placa ornamental em relevo": "Ornament-Reliefplatte"
   },
   "ru": {
     "Tipo de projeto": "Тип проекта",
@@ -2223,7 +2263,17 @@ const LITHO_LOCALES={
     "ZIP HD — kit completo": "HD ZIP — полный комплект",
     "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "HD STL: криволинейный рассеиватель. HD ZIP: HD-рассеиватель и конструкция в созданной сетке.",
     "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "HD-рассеиватель: предел 8 млн отсчётов или 1,6 ГБ. Увеличьте шаг.",
-    "Difusor decorativo: use luminária comercial independente.": "Декоративный рассеиватель: используйте отдельный серийный светильник."
+    "Difusor decorativo: use luminária comercial independente.": "Декоративный рассеиватель: используйте отдельный серийный светильник.",
+    "Motor ornamental": "Движок орнаментов",
+    "Clássico 2.8": "Классический 2.8",
+    "Styles Pro experimental": "Экспериментальный Styles Pro",
+    "Composição ornamental": "Орнаментальная композиция",
+    "Discreta": "Сдержанная",
+    "Característica": "Характерная",
+    "Ornamental": "Богатая",
+    "Largura nominal da nervura (mm)": "Номинальная ширина ребра (мм)",
+    "Semente ornamental": "Зерно орнамента",
+    "Placa ornamental em relevo": "Рельефная декоративная панель"
   },
   "fr": {
     "Tipo de projeto": "Type de projet",
@@ -2668,7 +2718,17 @@ const LITHO_LOCALES={
     "ZIP HD — kit completo": "ZIP HD — kit complet",
     "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "STL HD : diffuseur courbe. ZIP HD : diffuseur HD et structure au maillage généré.",
     "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "Diffuseur HD : limite de 8 millions d’échantillons ou 1,6 Go. Augmentez le pas.",
-    "Difusor decorativo: use luminária comercial independente.": "Diffuseur décoratif : utilisez un luminaire commercial indépendant."
+    "Difusor decorativo: use luminária comercial independente.": "Diffuseur décoratif : utilisez un luminaire commercial indépendant.",
+    "Motor ornamental": "Moteur ornemental",
+    "Clássico 2.8": "Classique 2.8",
+    "Styles Pro experimental": "Styles Pro expérimental",
+    "Composição ornamental": "Composition ornementale",
+    "Discreta": "Discrète",
+    "Característica": "Caractéristique",
+    "Ornamental": "Ornementée",
+    "Largura nominal da nervura (mm)": "Largeur nominale de nervure (mm)",
+    "Semente ornamental": "Graine ornementale",
+    "Placa ornamental em relevo": "Plaque ornementale en relief"
   },
   "es": {
     "Tipo de projeto": "Tipo de proyecto",
@@ -3113,6 +3173,16 @@ const LITHO_LOCALES={
     "ZIP HD — kit completo": "ZIP HD — kit completo",
     "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "STL HD: difusor curvo. ZIP HD: difusor HD y estructura en malla generada.",
     "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "Difusor HD: límite de 8 millones de muestras o 1,6 GB. Aumente el paso.",
-    "Difusor decorativo: use luminária comercial independente.": "Difusor decorativo: use luminaria comercial independiente."
+    "Difusor decorativo: use luminária comercial independente.": "Difusor decorativo: use luminaria comercial independiente.",
+    "Motor ornamental": "Motor ornamental",
+    "Clássico 2.8": "Clásico 2.8",
+    "Styles Pro experimental": "Styles Pro experimental",
+    "Composição ornamental": "Composición ornamental",
+    "Discreta": "Discreta",
+    "Característica": "Característica",
+    "Ornamental": "Ornamental",
+    "Largura nominal da nervura (mm)": "Ancho nominal de nervadura (mm)",
+    "Semente ornamental": "Semilla ornamental",
+    "Placa ornamental em relevo": "Placa ornamental en relieve"
   }
 };
