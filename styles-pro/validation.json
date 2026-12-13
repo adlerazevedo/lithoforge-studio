@@ -1,0 +1,373 @@
+{
+  "scope": "60x80 mm signature screens; computational, not physical or artistic certification",
+  "parameters": {
+    "w": 60,
+    "h": 80,
+    "wall": 3,
+    "base": 2,
+    "styleFeature": 2,
+    "stylePreset": "signature",
+    "styleSeed": 42,
+    "styleDepth": 2
+  },
+  "assertions": 484,
+  "screenResults": [
+    {
+      "id": "minimal",
+      "name": "Minimalista",
+      "faces": 20680,
+      "openAreaRatio": 0.7358268519181863,
+      "motifs": [
+        "shadow line",
+        "fine stile"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "nordic",
+      "name": "Escandinavo",
+      "faces": 33856,
+      "openAreaRatio": 0.6012972146740889,
+      "motifs": [
+        "soft slat",
+        "soft radius"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "japandi",
+      "name": "Japandi",
+      "faces": 32040,
+      "openAreaRatio": 0.6211754820602329,
+      "motifs": [
+        "shoji",
+        "offset transom"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial",
+      "faces": 40824,
+      "openAreaRatio": 0.5098032732187221,
+      "motifs": [
+        "flange",
+        "rivet",
+        "rib"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "deco",
+      "name": "Art Déco",
+      "faces": 33444,
+      "openAreaRatio": 0.580881270569407,
+      "motifs": [
+        "sunburst",
+        "stepped chevron"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "gothic",
+      "name": "Gótico",
+      "faces": 30096,
+      "openAreaRatio": 0.5768663783664965,
+      "motifs": [
+        "lancet",
+        "rose window",
+        "mullion",
+        "transom"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "baroque",
+      "name": "Barroco",
+      "faces": 36064,
+      "openAreaRatio": 0.5494324877410883,
+      "motifs": [
+        "acanthus stem",
+        "volute",
+        "acanthus leaf",
+        "cartouche",
+        "cartouche tie"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "rococo",
+      "name": "Rococó",
+      "faces": 30304,
+      "openAreaRatio": 0.619191810682394,
+      "motifs": [
+        "rocaille stem",
+        "C scroll",
+        "S scroll",
+        "shell rib"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "nouveau",
+      "name": "Art Nouveau",
+      "faces": 31992,
+      "openAreaRatio": 0.6022975196888324,
+      "motifs": [
+        "whiplash",
+        "leaf",
+        "flower"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "modern",
+      "name": "Contemporâneo",
+      "faces": 27172,
+      "openAreaRatio": 0.6598968671630299,
+      "motifs": [
+        "offset plane",
+        "offset spine"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "organic",
+      "name": "Orgânico",
+      "faces": 32320,
+      "openAreaRatio": 0.5904900101085098,
+      "motifs": [
+        "Voronoi cell"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "geometric",
+      "name": "Geométrico",
+      "faces": 47176,
+      "openAreaRatio": 0.42994055090709893,
+      "motifs": [
+        "diagonal",
+        "horizontal"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "brutalist",
+      "name": "Brutalista",
+      "faces": 39672,
+      "openAreaRatio": 0.5386922761850907,
+      "motifs": [
+        "block",
+        "massive spine",
+        "cross beam"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "futuristic",
+      "name": "Futurista",
+      "faces": 29184,
+      "openAreaRatio": 0.6494335022248188,
+      "motifs": [
+        "aerodynamic fin",
+        "flow band"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "mediterranean",
+      "name": "Mediterrâneo",
+      "faces": 33464,
+      "openAreaRatio": 0.5485618691730415,
+      "motifs": [
+        "round arch",
+        "ceramic rosette",
+        "cornice"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "victorian",
+      "name": "Vitoriano",
+      "faces": 44016,
+      "openAreaRatio": 0.4087414847027617,
+      "motifs": [
+        "colonnette",
+        "floral medallion",
+        "dentil",
+        "dentil rail"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "moorish",
+      "name": "Mourisco",
+      "faces": 45144,
+      "openAreaRatio": 0.3986595447486465,
+      "motifs": [
+        "girih star",
+        "interlaced band"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "moroccan",
+      "name": "Marroquino",
+      "faces": 42864,
+      "openAreaRatio": 0.48164027090393713,
+      "motifs": [
+        "zellige star",
+        "tile cross",
+        "tile joint"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "steampunk",
+      "name": "Steampunk",
+      "faces": 34080,
+      "openAreaRatio": 0.5759246475437554,
+      "motifs": [
+        "gear tooth",
+        "gear hub",
+        "spoke",
+        "tie"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "rustic",
+      "name": "Rústico",
+      "faces": 28472,
+      "openAreaRatio": 0.6373651501903652,
+      "motifs": [
+        "grain",
+        "knot",
+        "grain tie"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "boho",
+      "name": "Boho",
+      "faces": 49600,
+      "openAreaRatio": 0.36492927065924996,
+      "motifs": [
+        "woven diamond",
+        "mandala"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "retro",
+      "name": "Retrô",
+      "faces": 27312,
+      "openAreaRatio": 0.6719481262197671,
+      "motifs": [
+        "capsule crown",
+        "capsule foot",
+        "capsule side",
+        "mid-century band"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "bauhaus",
+      "name": "Bauhaus",
+      "faces": 30604,
+      "openAreaRatio": 0.6278775951415831,
+      "motifs": [
+        "orthogonal",
+        "primary circle",
+        "primary triangle"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "cyberpunk",
+      "name": "Cyberpunk",
+      "faces": 26696,
+      "openAreaRatio": 0.6672186198559895,
+      "motifs": [
+        "circuit trace",
+        "terminal"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "coastal",
+      "name": "Costeiro",
+      "faces": 32324,
+      "openAreaRatio": 0.61006772697347,
+      "motifs": [
+        "wave",
+        "shell fan"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "classical",
+      "name": "Neoclássico",
+      "faces": 31812,
+      "openAreaRatio": 0.6022770100110053,
+      "motifs": [
+        "flute",
+        "meander",
+        "medallion"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "wabi",
+      "name": "Wabi-sabi",
+      "faces": 25380,
+      "openAreaRatio": 0.6884679536485392,
+      "motifs": [
+        "irregular seam",
+        "quiet line"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    },
+    {
+      "id": "abstract",
+      "name": "Abstrato",
+      "faces": 31508,
+      "openAreaRatio": 0.5991565410212729,
+      "motifs": [
+        "free gesture",
+        "ellipse",
+        "angular counterpoint"
+      ],
+      "removedTriangles": 0,
+      "audit": true
+    }
+  ]
+}

@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "status": "requirements_only",
+  "units": "mm",
+  "styles": [
+    {
+      "id": "minimal",
+      "name": "Minimalista",
+      "group": "racional",
+      "motifs": [
+        "filete",
+        "chanfro",
+        "moldura flutuante"
+      ],
+      "frame": "perfil liso com junta de sombra, cantos discretos",
+      "screen": "rasgos paralelos espaçados ou superfície fechada",
+      "families": "caixa de luz, prisma, cilindro",
+      "composition": "simetria axial; máximo de duas linhas de destaque; sem ornamento gratuito",
+      "defaults": {
+        "reliefMm": 1,
+        "pitchMm": 18,
+        "density": 0.12
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "nordic",
+      "name": "Escandinavo",
+      "group": "racional",
+      "motifs": [
+        "ripas",
+        "raios suaves",
+        "pé cônico decorativo"
+      ],
+      "frame": "borda arredondada, friso raso, base visualmente leve",
+      "screen": "ripas verticais de largura variável em sequência regular",
+      "families": "cilindro, cúpula, caixa de luz",
+      "composition": "ritmo vertical, baixa densidade, transições suaves",
+      "defaults": {
+        "reliefMm": 1.8,
+        "pitchMm": 14,
+        "density": 0.25
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "japandi",
+      "name": "Japandi",
+      "group": "racional",
+      "motifs": [
+        "shoji",
+        "montantes",
+        "travessas",
+        "juntas de sombra"
+      ],
+      "frame": "perfis retos e rebaixo visualmente profundo",
+      "screen": "grade retangular hierárquica com módulos de tamanhos distintos",
+      "families": "quadrangular, caixa de luz, arandela decorativa",
+      "composition": "assimetria equilibrada de módulos; preservar grandes vazios",
+      "defaults": {
+        "reliefMm": 1.5,
+        "pitchMm": 18,
+        "density": 0.3
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial",
+      "group": "racional",
+      "motifs": [
+        "flanges",
+        "rebites simulados",
+        "nervuras",
+        "chapas"
+      ],
+      "frame": "perfil de chapa dobrada, flange e nervura",
+      "screen": "fendas oblongas e furos circulares em fileiras",
+      "families": "prisma, cilindro, torre",
+      "composition": "repetição modular; fixadores decorativos distintos do hardware funcional",
+      "defaults": {
+        "reliefMm": 2.5,
+        "pitchMm": 15,
+        "density": 0.3
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "deco",
+      "name": "Art Déco",
+      "group": "geométrica",
+      "motifs": [
+        "leques",
+        "chevrons",
+        "raios solares",
+        "degraus"
+      ],
+      "frame": "frisos escalonados e cantos facetados",
+      "screen": "leques radiais e chevrons espelhados",
+      "families": "octogonal, torre, arandela decorativa",
+      "composition": "simetria bilateral, eixo dominante, 3–5 patamares",
+      "defaults": {
+        "reliefMm": 3.5,
+        "pitchMm": 18,
+        "density": 0.42
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "gothic",
+      "name": "Gótico",
+      "group": "histórica",
+      "motifs": [
+        "lancetas",
+        "arcos ogivais",
+        "trifólios",
+        "quadrifólios",
+        "rosáceas",
+        "pináculos decorativos"
+      ],
+      "frame": "moldura ogival, nervuras verticais, cornija escalonada",
+      "screen": "rendilhado por arcos e rosácea com anéis e pétalas vazadas",
+      "families": "prisma alto, arco ogival, lanterna poligonal",
+      "composition": "hierarquia vertical, rosácea focal; pináculos curtos e arredondados",
+      "defaults": {
+        "reliefMm": 4,
+        "pitchMm": 24,
+        "density": 0.48
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "baroque",
+      "name": "Barroco",
+      "group": "histórica",
+      "motifs": [
+        "volutas",
+        "folhas de acanto",
+        "cartelas",
+        "molduras convexas"
+      ],
+      "frame": "cornijas compostas, curvas de grande amplitude, cantos com acanto",
+      "screen": "arabescos bilaterais, volutas pareadas ligadas à borda",
+      "families": "vaso, sino, moldura de destaque",
+      "composition": "simetria de conjunto, composição centrada, densidade em cantos",
+      "defaults": {
+        "reliefMm": 5,
+        "pitchMm": 24,
+        "density": 0.6
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "rococo",
+      "name": "Rococó",
+      "group": "histórica",
+      "motifs": [
+        "conchas rocaille",
+        "curvas C/S",
+        "flores",
+        "cartelas assimétricas"
+      ],
+      "frame": "curvas suaves, conchas em cantos assimétricos",
+      "screen": "arabescos assimétricos e pétalas com ligações contínuas",
+      "families": "cúpula, vaso, elipse",
+      "composition": "assimetria controlada; composição mais leve que barroco",
+      "defaults": {
+        "reliefMm": 4,
+        "pitchMm": 23,
+        "density": 0.44
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "nouveau",
+      "name": "Art Nouveau",
+      "group": "orgânica",
+      "motifs": [
+        "linhas em chicote",
+        "caules",
+        "folhas",
+        "pétalas",
+        "nervuras"
+      ],
+      "frame": "contorno vegetal contínuo, friso sinuoso",
+      "screen": "caules Bézier ramificados, folhas e pétalas vazadas",
+      "families": "vaso, sino, cúpula",
+      "composition": "continuidade tangencial; evitar pontas frágeis e cruzamentos soltos",
+      "defaults": {
+        "reliefMm": 3.5,
+        "pitchMm": 22,
+        "density": 0.42
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "modern",
+      "name": "Contemporâneo",
+      "group": "racional",
+      "motifs": [
+        "planos deslocados",
+        "faixas",
+        "recortes",
+        "junta de sombra"
+      ],
+      "frame": "camadas discretas, assimetria volumétrica",
+      "screen": "fendas deslocadas e planos sobrepostos",
+      "families": "caixa de luz, prisma, cônica",
+      "composition": "equilíbrio de volumes e espaços negativos",
+      "defaults": {
+        "reliefMm": 2.2,
+        "pitchMm": 18,
+        "density": 0.25
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "organic",
+      "name": "Orgânico",
+      "group": "orgânica",
+      "motifs": [
+        "células Voronoi",
+        "nervuras",
+        "ramificações",
+        "ondas biomórficas"
+      ],
+      "frame": "contornos biomórficos suavizados",
+      "screen": "Voronoi com células poligonais de cantos arredondados, paredes mínimas",
+      "families": "globo aberto, vaso, torre",
+      "composition": "semente determinística, transições suaves, célula mínima; não confundir com Voronoi 3D volumétrico",
+      "defaults": {
+        "reliefMm": 3,
+        "pitchMm": 18,
+        "density": 0.45
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "geometric",
+      "name": "Geométrico",
+      "group": "geométrica",
+      "motifs": [
+        "triângulos",
+        "losangos",
+        "hexágonos",
+        "octógonos"
+      ],
+      "frame": "facetas e frisos prismáticos",
+      "screen": "tesselações de triângulos e hexágonos",
+      "families": "hexagonal, octogonal, prisma",
+      "composition": "repetição exata, alinhamento de fronteiras e fechamento periódico",
+      "defaults": {
+        "reliefMm": 2.5,
+        "pitchMm": 16,
+        "density": 0.38
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "brutalist",
+      "name": "Brutalista",
+      "group": "tecnológica",
+      "motifs": [
+        "blocos",
+        "reentrâncias",
+        "nervuras espessas",
+        "ressaltos"
+      ],
+      "frame": "perfil maciço e degraus largos",
+      "screen": "fendas profundas de grande seção, poucos vazios",
+      "families": "prisma, torre, caixa de luz",
+      "composition": "massas dominantes, baixa densidade, sem treliça delicada",
+      "defaults": {
+        "reliefMm": 4,
+        "pitchMm": 24,
+        "density": 0.2
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "futuristic",
+      "name": "Futurista",
+      "group": "tecnológica",
+      "motifs": [
+        "aletas",
+        "hélices",
+        "anéis aerodinâmicos",
+        "faixas"
+      ],
+      "frame": "contorno fluido e nervuras inclinadas",
+      "screen": "fendas curvas com ritmo direcional",
+      "families": "torre, cônica, cilindro",
+      "composition": "direção contínua, transição progressiva, controlar inclinações",
+      "defaults": {
+        "reliefMm": 3.5,
+        "pitchMm": 16,
+        "density": 0.33
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "mediterranean",
+      "name": "Mediterrâneo",
+      "group": "histórica",
+      "motifs": [
+        "arcos plenos",
+        "rosetas cerâmicas",
+        "friso ondulado"
+      ],
+      "frame": "borda arredondada com arco pleno e friso baixo",
+      "screen": "arcos plenos repetidos e rosetas",
+      "families": "cúpula, sino, lanterna",
+      "composition": "repetição horizontal, composição aberta; inspiração regional, não reprodução histórica",
+      "defaults": {
+        "reliefMm": 2.8,
+        "pitchMm": 20,
+        "density": 0.35
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "victorian",
+      "name": "Vitoriano",
+      "group": "histórica",
+      "motifs": [
+        "rosetas",
+        "dentículos",
+        "contas",
+        "frisos florais",
+        "colunetas"
+      ],
+      "frame": "moldura composta e molduras de canto",
+      "screen": "trama floral simétrica com medalhões",
+      "families": "lanterna poligonal, sino, moldura",
+      "composition": "ornamentação em camadas, distinguir dos estilos barroco e gótico",
+      "defaults": {
+        "reliefMm": 4,
+        "pitchMm": 20,
+        "density": 0.5
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "moorish",
+      "name": "Mourisco",
+      "group": "geométrica",
+      "motifs": [
+        "girih",
+        "estrelas de 8/10 pontas",
+        "arco de ferradura",
+        "entrelaçados"
+      ],
+      "frame": "frisos geométricos contínuos e arcos de ferradura",
+      "screen": "rede de polígonos estrelados com entrelaçamento representado por faixas",
+      "families": "octogonal, lanterna, arco decorativo",
+      "composition": "simetria rotacional e repetição modular sem descontinuidade",
+      "defaults": {
+        "reliefMm": 3,
+        "pitchMm": 22,
+        "density": 0.45
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "moroccan",
+      "name": "Marroquino",
+      "group": "geométrica",
+      "motifs": [
+        "rosetas zellige",
+        "losangos",
+        "estrelas de oito pontas",
+        "arcos lobados"
+      ],
+      "frame": "moldura de módulos facetados e contorno lobado",
+      "screen": "tesselação de estrelas e cruzetas com unidades repetíveis",
+      "families": "hexagonal, octogonal, lanterna",
+      "composition": "mosaico modular; diferenciar do entrelaçado linear mourisco",
+      "defaults": {
+        "reliefMm": 3,
+        "pitchMm": 18,
+        "density": 0.43
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "steampunk",
+      "name": "Steampunk",
+      "group": "tecnológica",
+      "motifs": [
+        "engrenagens decorativas",
+        "rebites",
+        "flanges",
+        "tubulações falsas"
+      ],
+      "frame": "anéis sobrepostos e rebites volumétricos",
+      "screen": "engrenagens estilizadas e fendas conectadas à moldura",
+      "families": "cilindro, torre, prisma",
+      "composition": "hierarquia mecânica; nenhum componente funcional, pressurizado ou elétrico impresso",
+      "defaults": {
+        "reliefMm": 4,
+        "pitchMm": 22,
+        "density": 0.48
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "rustic",
+      "name": "Rústico",
+      "group": "orgânica",
+      "motifs": [
+        "veios",
+        "ripas",
+        "chanfros manuais",
+        "entalhes largos"
+      ],
+      "frame": "perfil irregular controlado e textura em baixo-relevo",
+      "screen": "ripas espaçadas com entalhes suaves",
+      "families": "caixa de luz, lanterna, prisma",
+      "composition": "irregularidade limitada por semente e envelope de encaixe",
+      "defaults": {
+        "reliefMm": 2.5,
+        "pitchMm": 20,
+        "density": 0.3
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "boho",
+      "name": "Boho",
+      "group": "orgânica",
+      "motifs": [
+        "losangos",
+        "tramas",
+        "franjas estilizadas",
+        "mandalas"
+      ],
+      "frame": "frisos trançados, ondas e contas integradas",
+      "screen": "trama diagonal, mandalas vazadas de grande escala",
+      "families": "cúpula, vaso, lanterna",
+      "composition": "repetição artesanal; franjas como sólido integrado, sem fios frágeis",
+      "defaults": {
+        "reliefMm": 2.8,
+        "pitchMm": 20,
+        "density": 0.4
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "retro",
+      "name": "Retrô",
+      "group": "tecnológica",
+      "motifs": [
+        "cápsulas",
+        "arcos arredondados",
+        "faixas",
+        "círculos concêntricos"
+      ],
+      "frame": "bordas arredondadas e degraus inspirados no design de meados do século XX",
+      "screen": "cápsulas e círculos em modulação alternada",
+      "families": "globo aberto, cúpula, sino",
+      "composition": "contraste de proporções, motivos grandes, poucos níveis",
+      "defaults": {
+        "reliefMm": 2.3,
+        "pitchMm": 22,
+        "density": 0.32
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "bauhaus",
+      "name": "Bauhaus",
+      "group": "racional",
+      "motifs": [
+        "círculos",
+        "quadrados",
+        "triângulos",
+        "cilindros"
+      ],
+      "frame": "formas primárias, cortes retos e junções visuais",
+      "screen": "grade ortogonal e círculos funcionais",
+      "families": "prisma, cilindro, globo aberto",
+      "composition": "composição racional; evitar tratar Bauhaus como ornamento histórico único",
+      "defaults": {
+        "reliefMm": 1.8,
+        "pitchMm": 20,
+        "density": 0.24
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "cyberpunk",
+      "name": "Cyberpunk",
+      "group": "tecnológica",
+      "motifs": [
+        "trilhas",
+        "chanfrados",
+        "placas segmentadas",
+        "linhas técnicas"
+      ],
+      "frame": "recortes angulares e faixas segmentadas",
+      "screen": "trilhas poligonais conectadas e fendas assimétricas",
+      "families": "torre, octogonal, arandela decorativa",
+      "composition": "densidade localizada, direção quebrada, sem alegar circuitos funcionais",
+      "defaults": {
+        "reliefMm": 3.5,
+        "pitchMm": 16,
+        "density": 0.45
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "coastal",
+      "name": "Costeiro",
+      "group": "orgânica",
+      "motifs": [
+        "ondas",
+        "conchas estilizadas",
+        "cordas em relevo"
+      ],
+      "frame": "borda ondulada de baixa amplitude",
+      "screen": "ondas contínuas e leques de conchas",
+      "families": "sino, cúpula, caixa de luz",
+      "composition": "linhas horizontais e vazios amplos; sem cordas estruturais impressas",
+      "defaults": {
+        "reliefMm": 2,
+        "pitchMm": 20,
+        "density": 0.3
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "classical",
+      "name": "Neoclássico",
+      "group": "histórica",
+      "motifs": [
+        "caneluras",
+        "dentículos",
+        "meandros",
+        "cornijas",
+        "medalhões"
+      ],
+      "frame": "perfil escalonado com cornija e friso denticulado",
+      "screen": "meandro ortogonal e colunetas simétricas",
+      "families": "prisma, cilindro, moldura",
+      "composition": "simetria, proporção e repetição regular; densidade menor que barroco",
+      "defaults": {
+        "reliefMm": 3,
+        "pitchMm": 20,
+        "density": 0.35
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "wabi",
+      "name": "Wabi-sabi",
+      "group": "orgânica",
+      "motifs": [
+        "ondulações suaves",
+        "entalhes discretos",
+        "irregularidade controlada"
+      ],
+      "frame": "contorno assimétrico suave, superfícies quase lisas",
+      "screen": "fendas orgânicas esparsas e irregulares",
+      "families": "vaso, sino, cúpula",
+      "composition": "imperfeição visual não estrutural; manter espessura e encaixe exatos",
+      "defaults": {
+        "reliefMm": 1.4,
+        "pitchMm": 25,
+        "density": 0.15
+      },
+      "status": "specified_not_implemented"
+    },
+    {
+      "id": "abstract",
+      "name": "Abstrato",
+      "group": "tecnológica",
+      "motifs": [
+        "curvas livres",
+        "planos intersectados visualmente",
+        "elipses",
+        "recortes"
+      ],
+      "frame": "silhueta assimétrica com planos e curvas",
+      "screen": "composição não figurativa de curvas e polígonos conectados",
+      "families": "torre, prisma, globo aberto",
+      "composition": "semente fixa, hierarquia visual, sem interseções reais de sólidos",
+      "defaults": {
+        "reliefMm": 3,
+        "pitchMm": 18,
+        "density": 0.38
+      },
+      "status": "specified_not_implemented"
+    }
+  ],
+  "applications": [
+    "frame",
+    "base_lid",
+    "screen",
+    "shade",
+    "separate_ornament"
+  ],
+  "presets": [
+    "discrete",
+    "signature",
+    "ornate"
+  ],
+  "notes": "Default parameters are proposed starting points, not validated settings. IDs match existing registry."
+}

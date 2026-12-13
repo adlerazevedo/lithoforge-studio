@@ -10,7 +10,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --check locale-en.js && node --check locale-global.js && node --check manual-global-data.js && node --check manual-global.js && node --check i18n.js && node --check welcome.js && node --check support.js && node --check pix-config.js && node --check filters.js && node --check curved-engine.js && node --check fabrication.js && node --check lighting-engine.js && node --check unified.js && node --check k1-engine.js && node --check k1-studio.js && node --check hd-engine.js && node --check engine-v2.js && node --check studio-v2.js && node --check sw.js
+      - run: node --check locale-en.js && node --check locale-global.js && node --check manual-global-data.js && node --check manual-global.js && node --check i18n.js && node --check welcome.js && node --check support.js && node --check pix-config.js && node --check filters.js && node --check curved-engine.js && node --check fabrication.js && node --check styles-pro-sculpture.js && node --check styles-pro-engine.js && node --check lighting-engine.js && node --check unified.js && node --check k1-engine.js && node --check k1-studio.js && node --check hd-engine.js && node --check engine-v2.js && node --check studio-v2.js && node --check sw.js
+      - run: node --check view-appearance.js && node tests/view-appearance.test.cjs
       - run: node tests/engine.test.cjs
 
       - run: node tests/hd.test.cjs
@@ -19,6 +20,10 @@ jobs:
           LITHO_FULL_HD: '1'
       - run: node tests/filters.test.cjs
       - run: node tests/lighting.test.cjs
+      - run: node tests/styles-pro.test.cjs
+      - run: node tests/styles-pro-sculpture.test.cjs
+      - run: node --check ornament-mount.js && node tests/ornament-mount.test.cjs
+      - run: node --check styles-pro-compositions.js && node tests/styles-pro-compositions.test.cjs
       - run: node tests/curved-hd.test.cjs
       - run: node tests/fabrication.test.cjs
       - run: node tests/manual.test.cjs
