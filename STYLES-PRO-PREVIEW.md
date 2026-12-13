@@ -1,4 +1,11 @@
-# Styles Pro 2.9 — prévia experimental, revisão 3
+# Styles Pro 2.9 — prévia experimental, revisão 4
+
+## Revisão 4 — diferenciação morfológica e qualificação P2
+112 entradas e 112 assinaturas geométricas distintas na referência 40 × 50 mm, sem duplicidades nesse conjunto. Foram modificados perfis, trajetórias e morfologias: frisos, conchas, flanges, nervuras, colunetas, ondas, chanfros, curvas, medalhões e outros motivos; corrigido também o perfil de franjas anteriormente inacessível. Foram repetidas 336 auditorias de topologia nas três escalas e 112 verificações de tamanho do STL, com aprovação. Assinatura distinta não comprova fidelidade artística, e há primitivas e aproximações compartilhadas. Ramificações, entrelaçados e outros motivos continuam simplificações; não constituem escultura histórica integral.
+
+Qualificação P2: executor `tests/styles-pro-matrix.test.cjs` e workflow `styles-pro-matrix.yml` cobrem os 1.260 casos de composição, 532 combinações de famílias e 140 contornos planejados (1.932 casos programados, sujeitos ao resultado dos relatórios da execução correspondente). Registra falhas de construção, topologia, limites dimensionais e ajuste analítico quando aplicável; não substitui auditoria de autointerseções, tolerância, fabricação ou revisão artística. Os ornamentos independentes são mapeados a três motivos na matriz, não presets nativos nem integração automática.
+
+## Revisão 3 (histórico)
 
 Biblioteca de ornamentos volumétricos independentes: 112 entradas correspondem nominalmente à matriz de requisitos, com 70 assinaturas geométricas distintas na referência de 40 × 50 mm. São 81 relevos escultóricos, oito lofts e 23 varreduras. Há reutilização de formas e aproximações estilizadas, não equivalência integral com os 112 motivos arquitetônicos especificados. Os nomes do catálogo são em português; novos controles foram traduzidos nos nove idiomas. O usuário pode selecionar o motivo por estilo e exportar STL, OBJ, 3MF ou ZIP pelo fluxo de acessórios. O catálogo 3D calcula projeções das malhas sob demanda e disponibiliza o STL de referência de cada entrada. A altura pedida não garante altura final da varredura, cujo raio é limitado pela escala. A base dos relevos é plana; varreduras são protótipos separados, com orientação e suportes a validar no fatiador. Não há união automática dos ornamentos às luminárias ou fixação mecânica projetada.
 
