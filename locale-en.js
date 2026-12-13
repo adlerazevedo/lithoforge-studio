@@ -463,5 +463,9 @@ const LITHO_EN={
   "Ornamento volumétrico": "Volumetric ornament",
   "Motivo volumétrico": "Volumetric motif",
   "Primeiro motivo": "First motif",
-  "Altura do ornamento (mm)": "Ornament height (mm)"
+  "Altura do ornamento (mm)": "Ornament height (mm)",
+  "Kit ornamental independente": "Independent ornament kit",
+  "Largura do ornamento (mm)": "Ornament width (mm)",
+  "Comprimento do ornamento (mm)": "Ornament length (mm)",
+  "Kit de suporte ornamental": "Ornament carrier kit"
 };
