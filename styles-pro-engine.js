@@ -20,7 +20,7 @@ case'geometric':for(let i=-n;i<=n;i++){line('diagonal',-1,i*2/n,1,i*2/n+2);line(
 case'brutalist':for(let i=0;i<3;i++){let x=-.65+i*.65;rect('block',x,0,.36,1.8);line('massive spine',x,-1,x,1)}line('cross beam',-1,0,1,0);break;
 case'futuristic':for(let i=0;i<n;i++){let x=-1+2*i/(n-1);curve('aerodynamic fin',[x,-1],[x+.55,-.4],[x-.55,.4],[x,1])}wave('flow band',0,.12,2);break;
 case'mediterranean':for(let i=0;i<3;i++)arch('round arch',-2/3+i*2/3,-1,.31,1.25,false);for(let x of [-.6,0,.6])rose('ceramic rosette',x,.66,.27,6);line('cornice',-1,.37,1,.37);break;
-case'victorian':grid('colonnette',4,3);for(let x of [-.5,.5])for(let y of [-.55,.55])rose('floral medallion',x,y,.34,8);for(let i=0;i<n;i++)rect('dentil',-1+2*(i+.5)/n,.04,.12,.15);break;
+case'victorian':grid('colonnette',4,3);for(let x of [-.5,.5])for(let y of [-.55,.55])rose('floral medallion',x,y,.34,8);for(let i=0;i<n;i++)rect('dentil',-1+2*(i+.5)/n,0,.12,.15);line('dentil rail',-1,0,1,0);break;
 case'moorish':for(let x of [-.66,0,.66])for(let y of [-.66,0,.66])star('girih star',x,y,.47,8,.5,Math.PI/8);for(let i=-2;i<=2;i++){line('interlaced band',-1,i*.66,1,i*.66+1.32);line('interlaced band',-1,i*.66+1.32,1,i*.66)}break;
 case'moroccan':for(let x of [-.5,.5])for(let y of [-.5,.5]){star('zellige star',x,y,.49,8,.43);rect('tile cross',x,y,.28,.28)}grid('tile joint',2,2);break;
 case'steampunk':for(let [x,y,r] of [[-.4,-.45,.48],[.35,.24,.54],[-.55,.63,.28]]){star('gear tooth',x,y,r,12,.78);arc('gear hub',x,y,r*.34,r*.34);for(let i=0;i<6;i++)line('spoke',x,y,x+r*.83*Math.cos(i*T/6),y+r*.83*Math.sin(i*T/6))}line('tie',-1,-.45,1,-.45);line('tie',-1,.63,1,.63);break;
