@@ -460,7 +460,11 @@ const LITHO_LOCALES={
     "Faixa superior": "上部带",
     "Faixa inferior": "下部带",
     "Centro": "中心",
-    "Perímetro": "周边"
+    "Perímetro": "周边",
+    "Ornamento volumétrico": "立体装饰",
+    "Motivo volumétrico": "立体图案",
+    "Primeiro motivo": "首个图案",
+    "Altura do ornamento (mm)": "装饰高度 (mm)"
   },
   "ja": {
     "Tipo de projeto": "プロジェクトの種類",
@@ -922,7 +926,11 @@ const LITHO_LOCALES={
     "Faixa superior": "上部帯",
     "Faixa inferior": "下部帯",
     "Centro": "中央",
-    "Perímetro": "周囲"
+    "Perímetro": "周囲",
+    "Ornamento volumétrico": "立体装飾",
+    "Motivo volumétrico": "立体モチーフ",
+    "Primeiro motivo": "最初のモチーフ",
+    "Altura do ornamento (mm)": "装飾高さ (mm)"
   },
   "hi": {
     "Tipo de projeto": "प्रोजेक्ट प्रकार",
@@ -1384,7 +1392,11 @@ const LITHO_LOCALES={
     "Faixa superior": "ऊपरी पट्टी",
     "Faixa inferior": "निचली पट्टी",
     "Centro": "केंद्र",
-    "Perímetro": "परिधि"
+    "Perímetro": "परिधि",
+    "Ornamento volumétrico": "त्रिआयामी अलंकरण",
+    "Motivo volumétrico": "त्रिआयामी आकृति",
+    "Primeiro motivo": "पहली आकृति",
+    "Altura do ornamento (mm)": "अलंकरण की ऊँचाई (mm)"
   },
   "de": {
     "Tipo de projeto": "Projekttyp",
@@ -1846,7 +1858,11 @@ const LITHO_LOCALES={
     "Faixa superior": "Oberes Band",
     "Faixa inferior": "Unteres Band",
     "Centro": "Mitte",
-    "Perímetro": "Umfang"
+    "Perímetro": "Umfang",
+    "Ornamento volumétrico": "Volumetrisches Ornament",
+    "Motivo volumétrico": "Volumetrisches Motiv",
+    "Primeiro motivo": "Erstes Motiv",
+    "Altura do ornamento (mm)": "Ornamenthöhe (mm)"
   },
   "ru": {
     "Tipo de projeto": "Тип проекта",
@@ -2308,7 +2324,11 @@ const LITHO_LOCALES={
     "Faixa superior": "Верхняя полоса",
     "Faixa inferior": "Нижняя полоса",
     "Centro": "Центр",
-    "Perímetro": "Периметр"
+    "Perímetro": "Периметр",
+    "Ornamento volumétrico": "Объёмный орнамент",
+    "Motivo volumétrico": "Объёмный мотив",
+    "Primeiro motivo": "Первый мотив",
+    "Altura do ornamento (mm)": "Высота орнамента (мм)"
   },
   "fr": {
     "Tipo de projeto": "Type de projet",
@@ -2770,7 +2790,11 @@ const LITHO_LOCALES={
     "Faixa superior": "Bande supérieure",
     "Faixa inferior": "Bande inférieure",
     "Centro": "Centre",
-    "Perímetro": "Périmètre"
+    "Perímetro": "Périmètre",
+    "Ornamento volumétrico": "Ornement volumétrique",
+    "Motivo volumétrico": "Motif volumétrique",
+    "Primeiro motivo": "Premier motif",
+    "Altura do ornamento (mm)": "Hauteur de l’ornement (mm)"
   },
   "es": {
     "Tipo de projeto": "Tipo de proyecto",
@@ -3232,6 +3256,10 @@ const LITHO_LOCALES={
     "Faixa superior": "Banda superior",
     "Faixa inferior": "Banda inferior",
     "Centro": "Centro",
-    "Perímetro": "Perímetro"
+    "Perímetro": "Perímetro",
+    "Ornamento volumétrico": "Ornamento volumétrico",
+    "Motivo volumétrico": "Motivo volumétrico",
+    "Primeiro motivo": "Primer motivo",
+    "Altura do ornamento (mm)": "Altura del ornamento (mm)"
   }
 };
