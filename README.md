@@ -1,6 +1,6 @@
 # LithoForge 2.9 — Styles Pro experimental preview
 
-28 distinct vector grammars, perforated screens, relief plaques, recessed frame front relief and supported base/lid band relief. 196 mesh audits and 484 computational assertions executed. Actual mesh gallery: [styles-pro-gallery.svg](styles-pro-gallery.svg). [Preview scope and limitations](STYLES-PRO-PREVIEW.md) · [Full design specification](STYLES-PRO-2.9.md). Not yet a complete professional architectural library; photographic diffuser and multipanel ornamentation remain pending, as do artistic and physical validation.
+28 distinct vector grammars, perforated screens, relief plaques, recessed frame front relief and supported base/lid band relief. 288 mesh audits executed, including curved HD, dual/quad frames and secondary composition; all 28 styles have three geometrically distinct screen presets. Actual mesh gallery: [styles-pro-gallery.svg](styles-pro-gallery.svg). [Preview scope and limitations](STYLES-PRO-PREVIEW.md) · [Full design specification](STYLES-PRO-2.9.md). Not yet a complete professional architectural library; the full motif library, advanced sculptural solids, artistic and physical validation remain pending.
 
 # LithoForge 2.8 — Curved HD preview
 
