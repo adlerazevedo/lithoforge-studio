@@ -1,3 +1,7 @@
+# LithoForge 2.9 — Styles Pro experimental preview
+
+28 distinct vector grammars, perforated screens, relief plaques, recessed frame front relief and supported base/lid band relief. 196 mesh audits and 484 computational assertions executed. Actual mesh gallery: [styles-pro-gallery.svg](styles-pro-gallery.svg). [Preview scope and limitations](STYLES-PRO-PREVIEW.md) · [Full design specification](STYLES-PRO-2.9.md). Not yet a complete professional architectural library; photographic diffuser and multipanel ornamentation remain pending, as do artistic and physical validation.
+
 # LithoForge 2.8 — Curved HD preview
 
 19 lighting families, including three non-load-bearing decorative prototypes for commercial pendant, floor and wall lighting. Nine curved shade families now support streamed binary HD STL and HD kit ZIP, with independent circumferential/axial sampling, up to 8 million samples or 1.6 GB per shade. Structural parts retain generated resolution. See [CURVED-HD.md](CURVED-HD.md) for exact scope and limits. No physical, thermal or structural certification.
