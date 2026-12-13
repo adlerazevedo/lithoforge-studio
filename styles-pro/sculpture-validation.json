@@ -2,7 +2,7 @@
   "status": "experimental",
   "sculptureAudits": 336,
   "additionalScreenAudits": 56,
-  "distinctReferenceGeometries": 105,
+  "distinctReferenceGeometries": 112,
   "scales": [
     [
       25,
@@ -20,7 +20,7 @@
       12
     ]
   ],
-  "scope": "Topology only; differentiated reference motifs, remaining shared forms; no physical or complete self-intersection validation",
+  "scope": "Topology only; 112 distinct reference signatures; some reused primitives and stylized forms; no physical or complete self-intersection validation",
   "referenceResults": [
     {
       "id": "minimal-1",
@@ -127,8 +127,8 @@
       "name": "rebites simulados",
       "method": "section loft",
       "faces": 6336,
-      "volume": 6276.9189938980235,
-      "signature": 2563666329
+      "volume": 7575.7291157247855,
+      "signature": 1710780535
     },
     {
       "id": "industrial-3",
@@ -316,8 +316,8 @@
       "name": "linhas em chicote",
       "method": "elliptic sweep",
       "faces": 7232,
-      "volume": 74.98184791166412,
-      "signature": 3968143109
+      "volume": 67.32705013463641,
+      "signature": 2705344366
     },
     {
       "id": "nouveau-2",
@@ -424,8 +424,8 @@
       "name": "ondas biomórficas",
       "method": "elliptic sweep",
       "faces": 7232,
-      "volume": 55.7248457059216,
-      "signature": 3823371627
+      "volume": 57.73152915452724,
+      "signature": 1383268117
     },
     {
       "id": "geometric-1",
@@ -559,8 +559,8 @@
       "name": "friso ondulado",
       "method": "elliptic sweep",
       "faces": 7232,
-      "volume": 55.7248457059216,
-      "signature": 3823371627
+      "volume": 63.08676263513298,
+      "signature": 2409883291
     },
     {
       "id": "victorian-1",
@@ -658,8 +658,8 @@
       "name": "losangos",
       "method": "sculpted relief",
       "faces": 12288,
-      "volume": 4999.023437500027,
-      "signature": 2840103491
+      "volume": 4200.544816992228,
+      "signature": 100477305
     },
     {
       "id": "moroccan-3",
@@ -856,8 +856,8 @@
       "name": "cilindros",
       "method": "section loft",
       "faces": 6336,
-      "volume": 6410.650427443593,
-      "signature": 2302098805
+      "volume": 9418.050609140662,
+      "signature": 2375873285
     },
     {
       "id": "cyberpunk-1",
@@ -901,8 +901,8 @@
       "name": "ondas",
       "method": "elliptic sweep",
       "faces": 7232,
-      "volume": 55.7248457059216,
-      "signature": 3823371627
+      "volume": 59.17016136260665,
+      "signature": 1768571599
     },
     {
       "id": "coastal-2",
@@ -955,8 +955,8 @@
       "name": "cornijas",
       "method": "sculpted relief",
       "faces": 12288,
-      "volume": 4394.921875000009,
-      "signature": 137476389
+      "volume": 3344.3659295200364,
+      "signature": 292341660
     },
     {
       "id": "classical-5",
@@ -1000,8 +1000,8 @@
       "name": "curvas livres",
       "method": "elliptic sweep",
       "faces": 7232,
-      "volume": 74.98184791166412,
-      "signature": 3968143109
+      "volume": 65.13045847149239,
+      "signature": 165558008
     },
     {
       "id": "abstract-2",
