@@ -23,6 +23,7 @@ jobs:
       - run: node tests/styles-pro.test.cjs
       - run: node tests/styles-pro-sculpture.test.cjs
       - run: node --check ornament-mount.js && node tests/ornament-mount.test.cjs
+      - run: node --check styles-pro-compositions.js && node tests/styles-pro-compositions.test.cjs
       - run: node tests/curved-hd.test.cjs
       - run: node tests/fabrication.test.cjs
       - run: node tests/manual.test.cjs
