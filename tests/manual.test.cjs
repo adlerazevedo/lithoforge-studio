@@ -12,6 +12,6 @@ for(const file of ['manual.html','manual-en.html']){
  for(const g of c.matchAll(/<div class="figure-passage"><p class="figure-context">([\s\S]*?)<\/p><div class="figure-inline[^"]*">([\s\S]*?)<\/div><\/div>/g)){
   const ids=[...g[2].matchAll(/id="fig-([^"]+)"/g)].map(m=>m[1]);assert.ok(ids.length>=1&&ids.length<=2);assert.ok(ids.every(id=>g[1].includes('href="#fig-'+id+'"')));
  }
- assert.ok(c.includes('data-layout-revision="styles-pro-6"'));
+ assert.ok(c.includes('data-layout-revision="styles-pro-7"'));
 }
 assert.equal(readingOrders[0],readingOrders[1]);console.log('OK: contextual figure placement, sequential shared numbering, small comparison groups and PDF revision');
