@@ -1,4 +1,12 @@
-# Styles Pro 2.9 — prévia experimental, revisão 4
+# Styles Pro 2.9 — prévia experimental, revisão 5
+
+## Revisão 5 — inspeção visual, catálogo e suporte ornamental
+- Fundo claro padrão, fundo escuro opcional, modo de materiais originais ou cor RGB personalizada e ajuste de iluminação. Preferência persistente no navegador, independente de geometria, espessura, foto, exportação e parâmetros de impressão. Controles de aparência nos nove idiomas; a página de composições permanece em português.
+- Catálogo computado de 420 fichas (28 × 3 × 5), com 504 malhas topologicamente aprovadas. Filtros por estilo, aplicação e composição, câmera e escala por aplicação. Os três ornamentos separados são motivos de referência, não presets nativos. Difusor de espessura uniforme sem fotografia; vistas montadas/explodidas adicionais e revisão artística pendentes.
+- Suporte ornamental deslizante: três peças independentes, com trilhos laterais, folga nominal e batente, sem bloqueio de retirada. 89 motivos com base plana em todos os 28 estilos, 23 varreduras recusadas. 267 conjuntos avaliados em três escalas e folgas: 801 auditorias topológicas e 267 auditorias limitadas de contatos sem candidatos. Não é verificação integral de percurso de inserção, retenção, carga ou resistência. Ornamento requer adesivo testado e suporte externo horizontal plano não aquecido; proibido uso suspenso ou vertical. Kit opcional exportado junto às 19 famílias de luminária (incluindo ZIP HD), independente do corpo da luminária. Não se afirma integração automática a superfícies curvas ou pontos de fixação específicos; o subconjunto ornamental não faz parte da vista de montagem da luminária.
+- A revisão 4 teve CI e qualificação P2 aprovados; resultados da revisão 5 devem ser consultados por commit. Ensaios de fatiamento, impressão, tolerâncias reais e fidelidade artística permanecem pendentes.
+
+## Revisão 4 (histórico)
 
 ## Revisão 4 — diferenciação morfológica e qualificação P2
 112 entradas e 112 assinaturas geométricas distintas na referência 40 × 50 mm, sem duplicidades nesse conjunto. Foram modificados perfis, trajetórias e morfologias: frisos, conchas, flanges, nervuras, colunetas, ondas, chanfros, curvas, medalhões e outros motivos; corrigido também o perfil de franjas anteriormente inacessível. Foram repetidas 336 auditorias de topologia nas três escalas e 112 verificações de tamanho do STL, com aprovação. Assinatura distinta não comprova fidelidade artística, e há primitivas e aproximações compartilhadas. Ramificações, entrelaçados e outros motivos continuam simplificações; não constituem escultura histórica integral.
