@@ -1,4 +1,17 @@
-# Styles Pro 2.9 — prévia experimental implementada
+# Styles Pro 2.9 — prévia experimental, revisão 2
+
+## Novidades da revisão
+- Os 28 estilos atuam também no difusor curvo fotográfico, com deslocamento radial comum às duas superfícies. Preserva a diferença radial entre elas e as zonas de encaixe; não garante transmissão óptica idêntica, pois a inclinação local muda. Usa a mesma função de amostragem na prévia e STL HD; a tesselação da prévia permanece limitada.
+- As caixas dupla e quádrupla recebem relevo frontal sobre a malha subdividida, sem deslocamento em X/Y e sem alteração das superfícies posteriores, assentos e painéis. O relevo desaparece junto às aberturas e ao perímetro.
+- Os três presets têm espaçamento de motivos distinto em cada estilo, além das variações existentes. A diferença geométrica não comprova qualidade estética.
+- Estilo secundário opcional em faixa superior, inferior, centro ou perímetro. Campos escalares combinados com transição suave; não é união exata de B-reps. Nos perfis curvos, a região refere-se ao domínio desenvolvido; nas faixas de base/moldura, ao domínio paramétrico da faixa. Treliças removem e reportam ilhas desconectadas; combinações podem perder detalhes.
+- 288 auditorias de malha na regressão ampliada: 196 anteriores + 28 difusores HD de teste + 56 molduras multipainel + 8 combinações de estilos. Os três presets foram comparados geometricamente para todos os 28 estilos. A regressão inclui 2.939.242 asserções individuais, predominantemente comparações de coordenadas; não são milhões de casos independentes. Os testes de referência de 60 × 80 mm não certificam todas as dimensões, estilos secundários, contornos, famílias ou materiais.
+
+## Limitações atuais
+O vocabulário de 77 rótulos ainda não equivale aos 112 itens planejados. Faltam ornamentos sólidos com loft/varredura e escultura em 3D avançada, maior resolução ornamental adaptativa, matrizes amplas de validação em escalas e famílias, revisão artística independente, fatiamento e prototipagem física. O catálogo atual mostra contornos reais de treliças, não todas as vistas profissionais planejadas. A composição por região é experimental. Os nove idiomas cobrem os novos controles; traduções completas de diagnósticos e manuais adicionais continuam parciais.
+
+## Registro da primeira revisão (histórico; os limites de difusor, multipainel e combinação foram superados na revisão 2)
+
 
 ## Escopo verificado
 28 gramáticas vetoriais distintas (77 rótulos de motivos somados por estilo; não correspondem um a um aos 112 itens da especificação). Curvas Bézier, arcos, espirais, rosetas, estrelas, linhas, células de Voronoi 2D por recorte de semiplanos. As curvas são polilinhas amostradas; a união de traços é aproximada por campo escalar sobre grade triangular, com recorte interpolado e extrusão fechada. Não é kernel CAD B-rep ou CSG volumétrico exato. As nervuras têm largura nominal, não espessura mínima certificada. Ilhas desconectadas da borda são removidas e reportadas; nos 28 exemplos do catálogo, nenhuma foi removida após correção do padrão vitoriano.
