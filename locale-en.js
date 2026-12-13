@@ -442,5 +442,15 @@ const LITHO_EN={
   "ZIP HD — kit completo": "HD ZIP — complete kit",
   "STL HD: difusor curvo. ZIP HD: difusor HD e estrutura na malha gerada.": "HD STL: curved diffuser. HD ZIP: HD diffuser and structure at generated resolution.",
   "Difusor HD: limite de 8 milhões de amostras ou 1,6 GB. Aumente o passo.": "HD diffuser: 8 million samples or 1.6 GB limit. Increase spacing.",
-  "Difusor decorativo: use luminária comercial independente.": "Decorative diffuser: use independent commercial lighting hardware."
+  "Difusor decorativo: use luminária comercial independente.": "Decorative diffuser: use independent commercial lighting hardware.",
+  "Motor ornamental": "Ornament engine",
+  "Clássico 2.8": "Classic 2.8",
+  "Styles Pro experimental": "Experimental Styles Pro",
+  "Composição ornamental": "Ornamental composition",
+  "Discreta": "Subtle",
+  "Característica": "Signature",
+  "Ornamental": "Ornate",
+  "Largura nominal da nervura (mm)": "Nominal rib width (mm)",
+  "Semente ornamental": "Ornament seed",
+  "Placa ornamental em relevo": "Relief ornament plaque"
 };
