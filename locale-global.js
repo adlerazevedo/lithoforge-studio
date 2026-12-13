@@ -464,7 +464,11 @@ const LITHO_LOCALES={
     "Ornamento volumétrico": "立体装饰",
     "Motivo volumétrico": "立体图案",
     "Primeiro motivo": "首个图案",
-    "Altura do ornamento (mm)": "装饰高度 (mm)"
+    "Altura do ornamento (mm)": "装饰高度 (mm)",
+    "Kit ornamental independente": "独立装饰件套件",
+    "Largura do ornamento (mm)": "装饰件宽度 (mm)",
+    "Comprimento do ornamento (mm)": "装饰件长度 (mm)",
+    "Kit de suporte ornamental": "装饰件支架套件"
   },
   "ja": {
     "Tipo de projeto": "プロジェクトの種類",
@@ -930,7 +934,11 @@ const LITHO_LOCALES={
     "Ornamento volumétrico": "立体装飾",
     "Motivo volumétrico": "立体モチーフ",
     "Primeiro motivo": "最初のモチーフ",
-    "Altura do ornamento (mm)": "装飾高さ (mm)"
+    "Altura do ornamento (mm)": "装飾高さ (mm)",
+    "Kit ornamental independente": "独立装飾キット",
+    "Largura do ornamento (mm)": "装飾の幅 (mm)",
+    "Comprimento do ornamento (mm)": "装飾の長さ (mm)",
+    "Kit de suporte ornamental": "装飾ホルダーキット"
   },
   "hi": {
     "Tipo de projeto": "प्रोजेक्ट प्रकार",
@@ -1396,7 +1404,11 @@ const LITHO_LOCALES={
     "Ornamento volumétrico": "त्रिआयामी अलंकरण",
     "Motivo volumétrico": "त्रिआयामी आकृति",
     "Primeiro motivo": "पहली आकृति",
-    "Altura do ornamento (mm)": "अलंकरण की ऊँचाई (mm)"
+    "Altura do ornamento (mm)": "अलंकरण की ऊँचाई (mm)",
+    "Kit ornamental independente": "स्वतंत्र सजावटी किट",
+    "Largura do ornamento (mm)": "सजावट की चौड़ाई (mm)",
+    "Comprimento do ornamento (mm)": "सजावट की लंबाई (mm)",
+    "Kit de suporte ornamental": "सजावटी होल्डर किट"
   },
   "de": {
     "Tipo de projeto": "Projekttyp",
@@ -1862,7 +1874,11 @@ const LITHO_LOCALES={
     "Ornamento volumétrico": "Volumetrisches Ornament",
     "Motivo volumétrico": "Volumetrisches Motiv",
     "Primeiro motivo": "Erstes Motiv",
-    "Altura do ornamento (mm)": "Ornamenthöhe (mm)"
+    "Altura do ornamento (mm)": "Ornamenthöhe (mm)",
+    "Kit ornamental independente": "Separater Ornament-Bausatz",
+    "Largura do ornamento (mm)": "Ornamentbreite (mm)",
+    "Comprimento do ornamento (mm)": "Ornamentlänge (mm)",
+    "Kit de suporte ornamental": "Ornamenthalter-Bausatz"
   },
   "ru": {
     "Tipo de projeto": "Тип проекта",
@@ -2328,7 +2344,11 @@ const LITHO_LOCALES={
     "Ornamento volumétrico": "Объёмный орнамент",
     "Motivo volumétrico": "Объёмный мотив",
     "Primeiro motivo": "Первый мотив",
-    "Altura do ornamento (mm)": "Высота орнамента (мм)"
+    "Altura do ornamento (mm)": "Высота орнамента (мм)",
+    "Kit ornamental independente": "Отдельный комплект орнамента",
+    "Largura do ornamento (mm)": "Ширина орнамента (мм)",
+    "Comprimento do ornamento (mm)": "Длина орнамента (мм)",
+    "Kit de suporte ornamental": "Комплект держателя орнамента"
   },
   "fr": {
     "Tipo de projeto": "Type de projet",
@@ -2794,7 +2814,11 @@ const LITHO_LOCALES={
     "Ornamento volumétrico": "Ornement volumétrique",
     "Motivo volumétrico": "Motif volumétrique",
     "Primeiro motivo": "Premier motif",
-    "Altura do ornamento (mm)": "Hauteur de l’ornement (mm)"
+    "Altura do ornamento (mm)": "Hauteur de l’ornement (mm)",
+    "Kit ornamental independente": "Kit ornemental indépendant",
+    "Largura do ornamento (mm)": "Largeur de l’ornement (mm)",
+    "Comprimento do ornamento (mm)": "Longueur de l’ornement (mm)",
+    "Kit de suporte ornamental": "Kit de support ornemental"
   },
   "es": {
     "Tipo de projeto": "Tipo de proyecto",
@@ -3260,6 +3284,10 @@ const LITHO_LOCALES={
     "Ornamento volumétrico": "Ornamento volumétrico",
     "Motivo volumétrico": "Motivo volumétrico",
     "Primeiro motivo": "Primer motivo",
-    "Altura do ornamento (mm)": "Altura del ornamento (mm)"
+    "Altura do ornamento (mm)": "Altura del ornamento (mm)",
+    "Kit ornamental independente": "Kit ornamental independiente",
+    "Largura do ornamento (mm)": "Ancho del ornamento (mm)",
+    "Comprimento do ornamento (mm)": "Longitud del ornamento (mm)",
+    "Kit de suporte ornamental": "Kit de soporte ornamental"
   }
 };
