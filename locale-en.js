@@ -459,5 +459,9 @@ const LITHO_EN={
   "Faixa superior": "Upper band",
   "Faixa inferior": "Lower band",
   "Centro": "Center",
-  "Perímetro": "Perimeter"
+  "Perímetro": "Perimeter",
+  "Ornamento volumétrico": "Volumetric ornament",
+  "Motivo volumétrico": "Volumetric motif",
+  "Primeiro motivo": "First motif",
+  "Altura do ornamento (mm)": "Ornament height (mm)"
 };
