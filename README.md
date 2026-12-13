@@ -1,3 +1,7 @@
+# LithoForge 2.8 — Curved HD preview
+
+19 lighting families, including three non-load-bearing decorative prototypes for commercial pendant, floor and wall lighting. Nine curved shade families now support streamed binary HD STL and HD kit ZIP, with independent circumferential/axial sampling, up to 8 million samples or 1.6 GB per shade. Structural parts retain generated resolution. See [CURVED-HD.md](CURVED-HD.md) for exact scope and limits. No physical, thermal or structural certification.
+
 # LithoForge 2.7 — Fabrication preview
 
 Experimental fabrication extension, in the same workspace. Adds two- and four-photo rectangular lightboxes (16 lamp-family options total), a matching pointed-arch photographic panel, seven independent fabrication accessory types, and a bounded inter-part triangle-contact audit. The multi-photo frames have fixed divider geometry, not the radial-style ornaments.
